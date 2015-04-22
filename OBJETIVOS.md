@@ -1,7 +1,5 @@
-## OBJETIVOS
 
-
-### Objetivos SI
+## Objetivos SI
 
 * Configuración inicial del MIFI UNE, por ser nuevo o luego de un RESET.
 
@@ -9,7 +7,7 @@
 
 
 
-### Objetivos NO
+## Objetivos NO
 
 * NO HAY Indicaciones paso a paso con cada diminuto detalles.
 
