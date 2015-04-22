@@ -1,4 +1,3 @@
-## Acerca del autor
 
 > Soy un usuario más, con conocimientos básicos en redes y configuración de software.  
 > NO trabajo para UNE, CLARO o QUANTA.  
