@@ -5,7 +5,7 @@ NOTAS:
 * Actualice estos datos con los de su equipo, van a ser necesarios al usar y configurar el MIFI UNE.
 
 
-### Claves iniciales (de Fábrica) - INSEGURAS
+#### Claves iniciales (de Fábrica) - INSEGURAS
 
 * Red WIFI en el MIFI UNE:  
 `SSID: UNE4GLTE1234`  
@@ -19,7 +19,7 @@ http://192.168.0.1/
 `password: Adm!nLT3*`
 
 
-### Claves configuradas (por usted) - SEGURAS
+#### Claves configuradas (por usted) - SEGURAS
 > NOTA: son seguras hasta que éste documento caiga en las manos equivocadas ;-]
 
 * Red WIFI en el MIFI UNE:  
