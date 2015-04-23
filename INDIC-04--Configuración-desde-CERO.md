@@ -12,38 +12,38 @@ Si la conexión es exitosa se abre automáticamente la página para configuraci�
 
 
 -- http://192.168.0.1/device/lang.htm  
-Cambio idioma inglés.  
+Cambio a idioma inglés.  
 > Preferible, para evitar ver palabras en español mal escritas o mal traducidas.
 
 
 -- http://192.168.0.1/device/pwr_manag.htm  
 Cambia los tiempos para que el MIFI UNE entre en modo de ahorro de energía.  
-El modo se activa cuando no hay equipos conectados a la WIFI del MIFI UNE.  
-> NOTA: para reactivar el MIFI UNE basta con presionar el botón de encendido.
-
 _Suspend_: Cantidad de tiempo para suspender el MIFI UNE.  
 _Deep Sleep_: Cantidad de tiempo para hibernar el MIFI UNE.
+
+El modo se activa cuando no hay equipos conectados a la WIFI del MIFI UNE.  
+> NOTA: para reactivar el MIFI UNE basta con presionar el botón de encendido.
 
 
 -- http://192.168.0.1/device/sys_manag.htm  
 CAMBIO contraseña (password) para el usuario administrador del MIFI UNE.  
 OPCIONAL cambio usuario (username).  
-> IMPORTANTE: Recordar actualizar estos datos en la sección Error: Reference source not found.
 
 
 -- http://192.168.0.1/network/lan_setup.htm  
 CAMBIO dirección IP para red WIFI generada por el MIFI UNE.  
 
-Cambie los valores necesarios y al final presione el botón APPLY. Espere un momento y vuelva a conectarse usando la nueva dirección IP.
+Cambie los valores necesarios y al final presione el botón APPLY. Espere un momento y vuelva a conectarse usando la nueva dirección IP.  
 > NOTA: Si tiene problemas para volver a conectarse con la dirección de configuración; conecte a otra WIFI y luego a la del MIFI UNE. O apague y encienda la WIFI y verifique que se conecta a la red WIFI generada por el MIFI UNE.
 
-> IMPORTANTE: Recordar actualizar estos datos en la sección Error: Reference source not found.
 
-_Network Setup - Local IP Address_  
+**Network Setup - Local IP Address**  
 CAMBIE la dirección IP a una por ejemplo: 192.168.**11.1**  
-> Mantener el número 192.168, ya que esto la identifica como una red en el rango de IP privadas. Tal como explican acá http://es.wikipedia.org/wiki/Red\_privada
+> Mantener el número 192.168, ya que así la identifica como una red en el rango de IP privadas.  
+Tal como explican acá http://es.wikipedia.org/wiki/Red_privada
 
-_DHCP Setup_  
+
+**DHCP Setup**  
 Juegue con estos rangos si sabe lo que hace, si no sabe... ni los vea!  
 Ejemplo valores predeterminados.  
 `DHCP Server: Enabled`  
@@ -51,8 +51,8 @@ Ejemplo valores predeterminados.
 
 
 -- http://192.168.11.1/wifi/ssid1.htm  
-Nombre y clave de la WIFI UNE.  
-Cambie los valores necesarios y al final presione el botón APPLY. Espere un momento y vuelva a conectarse a la nueva WIFI.
+Cambie los valores necesarios (nombre y clave de la WIFI UNE) y al final presione el botón APPLY.  
+Espere un momento y vuelva a conectarse a la nueva WIFI.
 
 **Wi-Fi Settings**
 
@@ -65,6 +65,7 @@ Generalmente se deja en AUTO.
 Broadcast Network Name (SSID)  
 Generalmente se deja la marca.  
 Se quita la marca si no quiere que su WIFI ande “gritando” (Broadcast) su nombre.
+
 
 **Wi-Fi Security**
 
