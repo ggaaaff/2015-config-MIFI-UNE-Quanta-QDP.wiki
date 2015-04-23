@@ -1,12 +1,13 @@
+### Conexión de administrador para configuración
+
 * MIFI UNE encendido.
 
-> NOTA: revisar la sección: 
-#Claves de referencia.
+> NOTA: revisar la sección: Claves de referencia.
 
 
 * En el equipo (computador, tablet o smartphone) desde el cual se va a realizar la configuración.
 
-* Lo conecto a la red WIFI generada por el MIFI UNE:  
+* Lo conecta a la red WIFI generada por el MIFI UNE:  
 Usando la configuración WIFI o por un cable USB.
 
 * En el navegador web, abro la dirección para configurar el MIFI UNE:  
