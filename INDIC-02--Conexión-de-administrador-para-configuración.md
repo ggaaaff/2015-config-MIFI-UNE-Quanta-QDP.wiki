@@ -1,0 +1,1 @@
+INDIC-02  Conexión de administrador para configuración
