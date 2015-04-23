@@ -97,10 +97,10 @@ En la pantalla se verá un icono rojo y la palabra RESET.
 Retire el objeto puntiagudo y espere que el equipo reinicie.  
 
 Luego podrá realizar lo que más le convenga:  
-Error: Reference source not found
-Error: Reference source not found
+Error: Reference source not found  
+Error: Reference source not found  
 
 
-**Batería Li-ion**
+**Batería Li-ion**  
 3.7 voltios - 1880 mAh - 6.956 Wh
 
