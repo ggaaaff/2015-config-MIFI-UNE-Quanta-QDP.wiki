@@ -1,5 +1,3 @@
-> 2015.04.04 Tomada como base la documentación de la guía rápida (impresa), que vino con el equipo.  
-
 
 > Piense en el MIFI UNE como un celular:  
 > * Porque puede enviar mensajes de texto (SMS).  
@@ -15,41 +13,39 @@
 
 ***
 
+> 2015.04.04 Tomada como base la documentación de la guía rápida (impresa), que acompaña el equipo.  
+
+
 ### Partes Externas
 
-**LED indicador**
-
+**LED indicador**  
 Color rojo al estar cargando la batería interna.
 
-**Botón encendido**
-
+**Botón encendido**  
 Presión de unos 5 segundos para encender o apagar el equipo.
 
-Con el equipo encendido, presión del botón para:
+Con el equipo encendido, presión del botón para:  
+Activar pantalla y mostrar la hora/ fecha.  
+Mostrar el nombre de la red WIFI que genera el MIFI UNE.  
 
-Activar pantalla y mostrar la hora/ fecha.
 
-Mostrar el nombre de la red WIFI que genera el MIFI UNE.
-
-**Botón LTE**
-
+**Botón LTE**  
 Si el equipo está en la red 3G y se presiona dos veces seguidas, el MIFI UNE realiza la búsqueda y conexión a la red 4G LTE.
 
-**Tarjeta micro SD**
 
-Para usar como recurso de red compartido.
+**Tarjeta micro SD**  
+Para usar como recurso de red compartido.  
+> NOTA: revisar la sección: Error: Reference source not found
 
-NOTA: revisar la sección: Error: Reference source not found
 
-**Puerto micro USB**
+**Puerto micro USB**  
+Para conexión del adaptador de corriente eléctrica.  
 
-Para conexión del adaptador de corriente eléctrica.
+> OBSERVACIÓN: También se puede conectar a un computador para carga de la batería y establecer conexión a la red WIFI del MIFI UNE, sin necesidad de claves.  
+> Esto utiliza el modo **USB Ethernet** del computador.
 
-OBSERVACIÓN: También se puede conectar a un computador para carga de la batería y establecer conexión a la red WIFI del MIFI UNE, sin necesidad de claves.
 
-Esto utiliza el modo **USB Ethernet** del computador.
-
-**Iconos en la pantalla**
+**Iconos en la pantalla**  
 
 Intensidad de la señal (3G, 4G LTE o WIFI) a la que está conectado el equipo.
 
