@@ -14,5 +14,5 @@ http://192.168.11.1/device/reset_default.htm
 
 
 * Luego podrá realizar lo que más le convenga:  
-# Configuración desde CERO  
-# Aplicar configuración guardada en archivo
+Configuración desde CERO  
+Aplicar configuración guardada en archivo
