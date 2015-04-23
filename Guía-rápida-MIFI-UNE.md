@@ -56,16 +56,18 @@ El MIFI UNE tiene un modo de operación HOTSPOT WIFI que te permitirá adicionar
 
 #### Para activar el modo HOTSPOT WIFI sigue estos pasos:
 
-Cuando estés conectado a tu MIFI UNE, ingresa a la página de configuración abriendo un navegador:  
+* Cuando estés conectado a tu MIFI UNE, ingresa a la página de configuración abriendo un navegador:  
 Digita la dirección http://192.168.0.1  
 Digita estos datos:  
 > Usuario: admin  
 Contraseña: Adm!nLT3*  
 
 
-Selecciona la opción “Configurar Red / Modo WIFI”.  
-Selecciona la opción “SSID1 & WIFI”.  
-Haz clic en “Aplicar” y espera a que se muestre el mensaje “Configuración completada”.  
+* Selecciona la opción “Configurar Red / Modo WIFI”.  
+
+* Selecciona la opción “SSID1 & WIFI”.  
+
+* Haz clic en “Aplicar” y espera a que se muestre el mensaje “Configuración completada”.  
 
 
 
