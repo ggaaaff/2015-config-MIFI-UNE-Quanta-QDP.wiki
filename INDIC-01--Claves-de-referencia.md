@@ -1,4 +1,6 @@
-NOTA:  
+### Claves de referencia
+
+NOTAS:  
 * Los siguientes valores varían en cada equipo MIFI UNE.  
 * Actualice estos datos con los de su equipo, van a ser necesarios al usar y configurar el MIFI UNE.
 
