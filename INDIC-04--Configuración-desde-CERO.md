@@ -6,7 +6,10 @@ Necesaria realizarla luego de un RESET o por ser nuevo el MIFI UNE.
 > NOTA: Revise la sección: Error: Reference source not found.
 
 
--- Conectarse a la red WIFI generada por el MIFI UNE y luego a la dirección para configurar el MIFI UNE:  
+-- Conectarse a la red WIFI generada por el MIFI UNE 
+
+
+-- Conectarse a la dirección para configurar el MIFI UNE  
 Siga las instrucciones en la sección: Error: Reference source not found.  
 Si la conexión es exitosa se abre automáticamente la página para configuración rápida u otra con la información de estado.
 
@@ -33,14 +36,15 @@ OPCIONAL cambio usuario (username).
 -- http://192.168.0.1/network/lan_setup.htm  
 CAMBIO dirección IP para red WIFI generada por el MIFI UNE.  
 
-Cambie los valores necesarios y al final presione el botón APPLY. Espere un momento y vuelva a conectarse usando la nueva dirección IP.  
+Cambie los valores necesarios y al final presione el botón APPLY.  
+Espere un momento y vuelva a conectarse usando la nueva dirección IP.  
 > NOTA: Si tiene problemas para volver a conectarse con la dirección de configuración; conecte a otra WIFI y luego a la del MIFI UNE. O apague y encienda la WIFI y verifique que se conecta a la red WIFI generada por el MIFI UNE.
 
 
 **Network Setup - Local IP Address**  
 CAMBIE la dirección IP a una por ejemplo: 192.168.**11.1**  
 > Mantener el número 192.168, ya que así la identifica como una red en el rango de IP privadas.  
-Tal como explican acá http://es.wikipedia.org/wiki/Red_privada
+Tal como explican acá: http://es.wikipedia.org/wiki/Red_privada
 
 
 **DHCP Setup**  
@@ -51,8 +55,9 @@ Ejemplo valores predeterminados.
 
 
 -- http://192.168.11.1/wifi/ssid1.htm  
-Cambie los valores necesarios (nombre y clave de la WIFI UNE) y al final presione el botón APPLY.  
+Cambie los valores necesarios (para nombre y clave de la WIFI) y al final presione el botón APPLY.  
 Espere un momento y vuelva a conectarse a la nueva WIFI.
+
 
 **Wi-Fi Settings**
 
@@ -82,3 +87,4 @@ Siga las instrucciones en sección: Error: Reference source not found.
 
 #### Conexión a WIFI casa  
 Siga las instrucciones en sección: Error: Reference source not found.
+
