@@ -89,12 +89,10 @@ http://192.168.11.1/app/statistics.htm
 Información de estado.
 
 **LTE Connection**  
-Connection Status: Connected
-
+Connection Status: Connected  
 El botón CONNECT es la forma manual para conectar / desconectar los datos por celular. Ya sea para ahorro de batería o dinero en el plan de datos.
 
-Recuerde para tener una conexión automática, cada vez que encienda el MIFI UNE, se coloca la marca en **Auto Connect** y clic en el botón APPLY, en:  
-http://192.168.11.1/network/lte_setup.htm
+> Recuerde para tener una conexión automática, cada vez que encienda el MIFI UNE, se coloca la marca en **Auto Connect** y clic en el botón APPLY, en: http://192.168.11.1/network/lte_setup.htm
 
 
 -- A partir de éste momento los equipos (computador, tablet, smartphone, nevera, etc) que conecte al MIFI UNE tienen la posibilidad de acceso a Internet.
@@ -105,8 +103,7 @@ http://192.168.11.1/network/lte_setup.htm
 -- Si posee dispositivos Android tiene la posibilidad de marcar el equipo MIFI UNE como un punto de acceso con datos celular (MOBILE HOTSPOT)  
 Ésto da la posibilidad de recibir una advertencia si intenta descargar una gran cantidad de datos mientras se encuentra conectado por 3G o 4G.
 
-Detalles de donde se encuentra "escondida" ésta opción en Android.
-> Fuente con la información:  
+> Detalles de donde se encuentra "escondida" ésta opción en Android:  
 How to tag Wifi access points as mobile hotspots on your Android device  
 By Alex Dobie | Jan 29 2013  
 http://www.androidcentral.com/how-tag-wifi-access-points-hotspots-your-android-device
