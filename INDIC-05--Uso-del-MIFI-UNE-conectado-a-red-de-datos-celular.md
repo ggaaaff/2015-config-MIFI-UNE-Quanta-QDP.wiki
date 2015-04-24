@@ -21,7 +21,7 @@ FALTA TEST
 SSID1 & Wi-Fi  
 RECOMENDADO. Necesita que otros equipos tengan Internet al utilizar la red de datos por celular (3G o 4G LTE) o por la WIFI de la casa o trabajo, si está disponible.
 
-**WLAN**en modo: ON.  
+**WLAN** en modo: ON.  
 Uso modo ON para activar la red WIFI generada por el MIFI UNE.  
 Uso modo OFF para desactivar la red WIFI, pero puede conectarse al MIFI UNE usando el puerto USB.
 
@@ -31,7 +31,7 @@ Uso modo OFF para desactivar la red WIFI, pero puede conectarse al MIFI UNE usan
 Cambio configuración para red celular.
 
 **Auto Connect**  
-Recomiendo: quite la marca, si usa plan de datos PREPAGO.
+Recomiendo: quite la marca, si usa plan de datos PREPAGO.  
 Deje marcada si necesita tener conectado la red de datos por celular al encender el MIFI UNE.
 
 **Roaming**  
@@ -53,26 +53,26 @@ De cualquier operador para conectarse con datos 3G o una de CLARO para datos 4G 
 -- Verifica SIM activa o con saldo.  
 Se pueden realizar estos procesos y otros más, usando mensajes de texto (SMS) y códigos USSD.
 
-Escriba nuevos mensajes de texto (SMS) y revisa o borra los anteriores.  
-`http://192.168.11.1/app/sms_compose.htm`  
-`http://192.168.11.1/app/sms_inbox.htm`
+Escriba nuevos mensajes de texto (SMS) y revise o borre los anteriores.  
+http://192.168.11.1/app/sms_compose.htm  
+http://192.168.11.1/app/sms_inbox.htm
 
 
 http://192.168.11.1/app/ussd.htm  
-Por ejemplo con Tigo:  
-`*10# Consulta Saldo Prepago.`  
-`*111# Compra de paquetes Internet y otros.`
+> Por ejemplo con Tigo:  
+*10# Consulta Saldo Prepago.  
+*111# Compra de paquetes Internet y otros.
 
-Por ejemplo con Claro:  
-`*103# Consulta Saldo Prepago.`  
-`*611# Compra de paquetes Internet y otros.`
+> Por ejemplo con Claro:  
+*103# Consulta Saldo Prepago.  
+*611# Compra de paquetes Internet y otros.
 
 
 -- http://192.168.11.1/app/statistics_setup.htm  
 Posibles cambios que afectan el registro de estadísticas de consumo para datos celular.
 
-Monthly Statistic Starts From  
-Weekly Statistic Starts From  
+_Monthly Statistic Starts From_  
+_Weekly Statistic Starts From_   
 Día del mes y semana en que empieza a contar el plan de datos celular.
 
 **QUOTA**  
@@ -81,7 +81,7 @@ Limite de datos del plan, escribirlo como mega bytes por mes.
 
 **RESET**  
 Afecta las estadísticas de uso de datos por celular, colocándolas en cero.  
-Las cuales pueden ser vistas acá:
+> Las cuales pueden ser vistas acá:  
 http://192.168.11.1/app/statistics.htm
 
 
@@ -99,18 +99,19 @@ http://192.168.11.1/network/lte_setup.htm
 
 -- A partir de éste momento los equipos (computador, tablet, smartphone, nevera, etc) que conecte al MIFI UNE tienen la posibilidad de acceso a Internet.
 
-NOTA: Recuerde que por tratarse de una conexión por celular ésta puede ser lenta y si se dedica a ver vídeos en alta resolución, su cantidad de datos disponibles para navegación se van a ver seriamente disminuidos.
+> NOTA: Recuerde que por tratarse de una conexión por celular ésta puede ser lenta y si se dedica a ver vídeos en alta resolución, su cantidad de datos disponibles para navegación se van a ver seriamente disminuidos.
 
 
 -- Si posee dispositivos Android tiene la posibilidad de marcar el equipo MIFI UNE como un punto de acceso con datos celular (MOBILE HOTSPOT)  
 Ésto da la posibilidad de recibir una advertencia si intenta descargar una gran cantidad de datos mientras se encuentra conectado por 3G o 4G.
 
 Detalles de donde se encuentra "escondida" ésta opción en Android.
-> 
-Android 4 le llama: Mobile Hotspots.
-Android 5 le llama: Metered WIFI networks.
 > Fuente con la información:  
-How to tag Wifi access points as mobile hotspots on your Android device
-By Alex Dobie | Jan 29 2013
+How to tag Wifi access points as mobile hotspots on your Android device  
+By Alex Dobie | Jan 29 2013  
 http://www.androidcentral.com/how-tag-wifi-access-points-hotspots-your-android-device
+
+> 
+Android 4 le llama: Mobile Hotspots.  
+Android 5 le llama: Metered WIFI networks.  
 
