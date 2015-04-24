@@ -1,7 +1,6 @@
 ### Uso tarjeta micro SD como recurso de red compartido
 
 http://192.168.11.1/app/nas.htm
-
 Cambie los valores necesarios y al final presione el botón APPLY.
 
 **Device Name**  
@@ -12,8 +11,8 @@ CAMBIO nombre grupo de trabajo si es necesario.
 
 **NAS Access Mode**  
 Establezca tipo de permiso para el recurso de red compartido.
-
-`Disabled     NO acceso compartido.`  
-`Read/Write   Lectura y escritura.`  
-`Readonly     Solo lectura.`  
+> 
+`Disabled   -  Sin acceso compartido.`  
+`Read/Write -  Lectura y escritura.`  
+`Readonly   -  Solo lectura.`  
 
