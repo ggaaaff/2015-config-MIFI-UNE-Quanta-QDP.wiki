@@ -5,136 +5,112 @@ Tipo de uso básico para el cual se ha invertido en la compra del equipo.
 
 VERIFICACIÓN SIGUIENTES CONFIGURACIONES:
 
-http://192.168.11.1/network/wl_setting.htm
 
-Escoja el modo de uso.
-
+-- http://192.168.11.1/network/wl_setting.htm  
+Escoja el modo de uso.  
 Al activarlo el MIFI UNE se reinicia, espere un momento y vuelva a conectarse a la WIFI del MIFI UNE.
 
 **Wi-Fi Mode Settings**
 
-Single Mode
-
+Single Mode  
 Necesita que otros equipos tengan Internet al utilizar sólo la red de datos por celular (3G o 4G LTE).
 
-SSID1 & SSID2
-
+SSID1 & SSID2  
 FALTA TEST
 
-SSID1 & Wi-Fi
-
+SSID1 & Wi-Fi  
 RECOMENDADO. Necesita que otros equipos tengan Internet al utilizar la red de datos por celular (3G o 4G LTE) o por la WIFI de la casa o trabajo, si está disponible.
 
-**WLAN**en modo: ON.
-
-Uso modo ON para activar la red WIFI generada por el MIFI UNE.
-
+**WLAN**en modo: ON.  
+Uso modo ON para activar la red WIFI generada por el MIFI UNE.  
 Uso modo OFF para desactivar la red WIFI, pero puede conectarse al MIFI UNE usando el puerto USB.
 
-http://192.168.11.1/network/lte\_setup.htm
 
+
+-- http://192.168.11.1/network/lte_setup.htm  
 Cambio configuración para red celular.
 
-**Auto Connect**
-
+**Auto Connect**  
 Recomiendo: quite la marca, si usa plan de datos PREPAGO.
-
 Deje marcada si necesita tener conectado la red de datos por celular al encender el MIFI UNE.
 
-**Roaming**
-
-Recomiendo: quite la marca.
-
+**Roaming**  
+Recomiendo: quite la marca.  
 Deje marcada si necesita uso de roaming internacional.
 
-**Network Mode**
-
-Recomiendo: deje en AUTO.
-
+**Network Mode**  
+Recomiendo: deje en AUTO.  
 O seleccione 3G/2G o 4G si alguno de estas es su preferida.
 
-**APN**
-
+**APN**  
 Recomiendo: dejar en SELECTION.
 
-INSERTE una micro SIM de cualquier operador para conectarse con datos 3G o una de CLARO para datos 4G LTE.
 
-Verifica SIM activa o con saldo.
+-- INSERTE una micro SIM  
+De cualquier operador para conectarse con datos 3G o una de CLARO para datos 4G LTE.
 
+
+-- Verifica SIM activa o con saldo.  
 Se pueden realizar estos procesos y otros más, usando mensajes de texto (SMS) y códigos USSD.
 
-http://192.168.11.1/app/sms\_compose.htm
+Escriba nuevos mensajes de texto (SMS) y revisa o borra los anteriores.  
+`http://192.168.11.1/app/sms_compose.htm`  
+`http://192.168.11.1/app/sms_inbox.htm`
 
-http://192.168.11.1/app/sms\_inbox.htm
 
-Escribe nuevos mensajes de texto (SMS) y revisa o borra los anteriores.
+http://192.168.11.1/app/ussd.htm  
+Por ejemplo con Tigo:  
+`*10# Consulta Saldo Prepago.`  
+`*111# Compra de paquetes Internet y otros.`
 
-http://192.168.11.1/app/ussd.htm
+Por ejemplo con Claro:  
+`*103# Consulta Saldo Prepago.`  
+`*611# Compra de paquetes Internet y otros.`
 
-Por ejemplo con Tigo:
 
-\*10\# Consulta Saldo Prepago.
-
-\*111\# Compra de paquetes Internet y otros.
-
-Por ejemplo con Claro:
-
-\*103\# Consulta Saldo Prepago.
-
-\*611\# Compra de paquetes Internet y otros.
-
-http://192.168.11.1/app/statistics\_setup.htm
-
+-- http://192.168.11.1/app/statistics_setup.htm  
 Posibles cambios que afectan el registro de estadísticas de consumo para datos celular.
 
-Monthly Statistic Starts From
-
-Weekly Statistic Starts From
-
+Monthly Statistic Starts From  
+Weekly Statistic Starts From  
 Día del mes y semana en que empieza a contar el plan de datos celular.
 
-**QUOTA**
+**QUOTA**  
+Limite de datos del plan, escribirlo como mega bytes por mes.  
+> NOTA: así el plan sea “ilimitado”, el operador aplica algo llamado “uso razonable” u otro nombre similar... lo que a fin de cuentas es un límite.
 
-Limite de datos del plan, escribirlo como mega bytes por mes.
-
-NOTA: así el plan sea “ilimitado”, el operador aplica algo llamado “uso razonable” u otro nombre similar... lo que a fin de cuentas es un límite.
-
-**RESET**
-
-Afecta las estadísticas de uso de datos por celular, colocándolas en cero.
-
+**RESET**  
+Afecta las estadísticas de uso de datos por celular, colocándolas en cero.  
 Las cuales pueden ser vistas acá:
-
 http://192.168.11.1/app/statistics.htm
 
-http://192.168.11.1/status/info.htm
 
+-- http://192.168.11.1/status/info.htm  
 Información de estado.
 
-**LTE Connection**
-
+**LTE Connection**  
 Connection Status: Connected
 
 El botón CONNECT es la forma manual para conectar / desconectar los datos por celular. Ya sea para ahorro de batería o dinero en el plan de datos.
 
-Recuerde para tener una conexión automática, cada vez que encienda el MIFI UNE, se coloca la marca en **Auto Connect** y clic en el botón APPLY, en:
+Recuerde para tener una conexión automática, cada vez que encienda el MIFI UNE, se coloca la marca en **Auto Connect** y clic en el botón APPLY, en:  
+http://192.168.11.1/network/lte_setup.htm
 
-http://192.168.11.1/network/lte\_setup.htm
 
-A partir de éste momento los equipos (computador, tablet, smartphone, nevera, etc) que conecte al MIFI UNE tienen la posibilidad de acceso a Internet.
+-- A partir de éste momento los equipos (computador, tablet, smartphone, nevera, etc) que conecte al MIFI UNE tienen la posibilidad de acceso a Internet.
 
 NOTA: Recuerde que por tratarse de una conexión por celular ésta puede ser lenta y si se dedica a ver vídeos en alta resolución, su cantidad de datos disponibles para navegación se van a ver seriamente disminuidos.
 
-Si posee dispositivos Android tiene la posibilidad de marcar el equipo MIFI UNE como un punto de acceso con datos celular (MOBILE HOTSPOT), lo cual da la posibilidad de recibir una advertencia si intenta descargar una gran cantidad de datos mientras se encuentra conectado por 3G o 4G.
 
-Detalles de donde se encuentra escondida esta opción en Android en la foto.
+-- Si posee dispositivos Android tiene la posibilidad de marcar el equipo MIFI UNE como un punto de acceso con datos celular (MOBILE HOTSPOT)  
+Ésto da la posibilidad de recibir una advertencia si intenta descargar una gran cantidad de datos mientras se encuentra conectado por 3G o 4G.
 
+Detalles de donde se encuentra "escondida" ésta opción en Android.
+> 
 Android 4 le llama: Mobile Hotspots.
-
 Android 5 le llama: Metered WIFI networks.
-
+> Fuente con la información:  
 How to tag Wifi access points as mobile hotspots on your Android device
-
 By Alex Dobie | Jan 29 2013
-
 http://www.androidcentral.com/how-tag-wifi-access-points-hotspots-your-android-device
+
