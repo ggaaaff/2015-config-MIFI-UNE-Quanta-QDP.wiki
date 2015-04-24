@@ -6,7 +6,6 @@ http://192.168.11.1/device/reset_default.htm
 
 
 #### RESET
-
 Borra TODAS las configuraciones actuales y restablece las iniciales de fabrica.  
 > IMPORTANTE: Recomiendo sacar la SIM para evitar consumo de datos (por celular) no deseados.
 
@@ -16,6 +15,5 @@ Aplicar configuración guardada en archivo
 
 
 #### REBOOT
-
 Reinicia el equipo MIFI UNE: lo apaga y enciende.
 
