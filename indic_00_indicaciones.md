@@ -2,21 +2,20 @@
 ### Indicaciones
 
 [[Claves de referencia|indic_referencias]]  
-[[Conexión de administrador para configuración|indic_conex_admin]]  
 
+[[Conexión de administrador para configuración|indic_conex_admin]]  
 [[Dudas con la configuración del MIFI UNE|indic_dudas]]  
+
 [[Configuración desde CERO|indic_desde_cero]]  
 [[Uso del MIFI UNE conectado a red de datos celular|indic_red_celular]]  
 [[Uso del MIFI UNE como puente hacía la WIFI de la casa o trabajo|indic_puente_wifi]]  
 
 [[Aplicar configuración guardada en archivo|indic_config_archivo]]  
-
 [[Revisión información de estado (STATUS)|indic_status]]  
-[[Otras configuraciones|indic_otras]]  
-[[Uso de Reset y Reboot|indic_reset_reboot]]  
 
 [[Uso tarjeta micro SD como recurso de red compartido|indic_tarjeta_sd]]  
-
+[[Uso de Reset y Reboot|indic_reset_reboot]]  
+[[Otras configuraciones|indic_otras]]  
 
 
 
