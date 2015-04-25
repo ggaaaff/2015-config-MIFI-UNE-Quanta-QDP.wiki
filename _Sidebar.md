@@ -1,8 +1,6 @@
-[[Introducción|home]]
-
+[[Introducción|home]]  
 Partes [[externas|guia_mifi_hardware#partes-externas]] e [[internas|guia_mifi_hardware#partes-internas]]  
-
-[[Indicaciones|indic_00_indicaciones]]
+[[Indicaciones|indic_00_indicaciones]]  
 
 Sobre el proyecto  
 * [[Objetivos|proy_objetivos]]  
