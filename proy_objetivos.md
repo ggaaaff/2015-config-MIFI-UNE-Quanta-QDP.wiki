@@ -3,7 +3,7 @@
 
 * Configuración inicial del MIFI UNE, por ser nuevo o luego de un RESET.
 
-* [[INDICACIONES|INDICACIONES]] para tareas básicas, para no matarse la cabeza recordando cómo hacerlas.
+* [[INDICACIONES|indic_00_indicaciones]] para tareas básicas, para no matarse la cabeza recordando cómo hacerlas.
 
 
 
