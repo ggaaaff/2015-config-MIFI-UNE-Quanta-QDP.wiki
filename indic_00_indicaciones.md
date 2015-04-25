@@ -1,6 +1,9 @@
 
 ### Indicaciones
 
+En los siguientes enlaces encontrará más información para ayudar a resolver sus dudas en la configuración del equipo MIFI UNE QUANTA QDP.
+
+
 [[Claves de referencia|indic_referencias]]  
 
 [[Conexión de administrador para configuración|indic_conex_admin]]  
