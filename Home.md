@@ -5,11 +5,11 @@
 Hola, si no conoces o no recuerdas la secuencia de pasos necesarios para configurar el equipo **MIFI UNE QUANTA QDP**, éstas indicaciones te van a ayudar a salir de dudas.
 
 
-A partir de la documentación oficial que acompañaba al equipo, se armaron estas secciones...  
+A partir de la documentación oficial que acompañaba al equipo, se armaron estas dos secciones...  
 * Descripción de partes [[externas|guia_mifi_hardware#partes-externas]] e [[internas|guia_mifi_hardware#partes-internas]].  
 * Configuración rápida [[inicial|guia_mifi_software#gu%C3%ADa-r%C3%A1pida-mifi-une]].
 
-Luego de varias pruebas se logró establecer una **importante serie de  [[indicaciones|indic_00_indicaciones#indicaciones]]** que permiten configurar y utilizar el equipo de manera estable.  
+Luego de varias pruebas se establece una **serie de  [[indicaciones|indic_00_indicaciones#indicaciones]]** que permiten configurar y utilizar el equipo de manera estable.  
 
 
 Información sobre el proyecto:  
