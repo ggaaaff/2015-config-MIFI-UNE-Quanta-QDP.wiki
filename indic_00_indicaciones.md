@@ -25,5 +25,5 @@ En los siguientes enlaces encuentra más información que ayuda a configurar el 
 ***
 
 > 
-Usados nombres del menú en inglés.  
-Son necesarios conocimientos básicos de redes de computadoras, ya que se va a configurar un equipo tipo **router**.  
+* En las indicaciones se usan los nombres de menús en inglés.  
+* Son necesarios conocimientos básicos de redes de computadoras, ya que se va a configurar un equipo tipo **router**.  
