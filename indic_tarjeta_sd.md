@@ -1,6 +1,6 @@
 ### Uso tarjeta micro SD como recurso de red compartido
 
-http://192.168.11.1/app/nas.htm
+-- http://192.168.11.1/app/nas.htm  
 Cambie los valores necesarios y al final presione el botón APPLY.
 
 **Device Name**  
