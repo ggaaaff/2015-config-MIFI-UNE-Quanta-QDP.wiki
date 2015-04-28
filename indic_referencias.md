@@ -1,15 +1,18 @@
 ### Claves de referencia
 
-NOTAS:  
-* Los siguientes valores varían en cada equipo MIFI UNE.  
-* Actualice estos datos con los de su equipo, van a ser necesarios al usar y configurar el MIFI UNE.
+
+Los siguientes son ejemplos de plantillas para mantener organizadas sus claves de acceso.  
+> 
+Actualice estos datos con los de su equipo, van a ser necesarios al usar y configurar el MIFI UNE.  
 
 
 #### Claves iniciales (de Fábrica) - INSEGURAS
+> Los valores para la red WIFI (SSID y password) varían por cada equipo MIFI UNE.  
 
 * Red WIFI en el MIFI UNE:  
 `SSID: UNE4GLTE1234`  
 `password: 4glte123456`
+
 
 * Dirección IP del equipo MIFI UNE:  
 http://192.168.0.1/
