@@ -1,7 +1,7 @@
 
 ### INDICACIONES
 
-En los siguientes enlaces encuentra más información que ayuda a configurar el equipo **MIFI UNE QUANTA QDP**.
+En las siguientes secciones de la wiki encuentra más información para configurar el equipo **MIFI UNE QUANTA QDP**.
 
 
 [[Claves de referencia|indic_referencias]]  
@@ -25,5 +25,5 @@ En los siguientes enlaces encuentra más información que ayuda a configurar el 
 ***
 
 > 
-* En las indicaciones se usan los nombres de menús en inglés.  
+* En todas las indicaciones se usan los nombres de menús en inglés.  
 * Son necesarios conocimientos básicos de redes de computadoras, ya que se va a configurar un equipo tipo **router**.  
