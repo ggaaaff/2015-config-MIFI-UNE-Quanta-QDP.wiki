@@ -61,23 +61,23 @@ Espere un momento y vuelva a conectarse a la nueva WIFI.
 
 **Wi-Fi Settings**
 
-Network Name (SSID)  
+_Network Name (SSID)_  
 CAMBIO por un nombre de WIFI más amigable.
 
-Channel  
+_Channel_  
 Generalmente se deja en AUTO.
 
-Broadcast Network Name (SSID)  
+_Broadcast Network Name (SSID)_  
 Generalmente se deja la marca.  
 Se quita la marca si no quiere que su WIFI ande “gritando” (Broadcast) su nombre.
 
 
 **Wi-Fi Security**
 
-Security Mode  
+_Security Mode_  
 Generalmente se utiliza WPA2-PSK(AES).
 
-Security Key  
+_Security Key_  
 CAMBIO con WPA2-PSK(AES) por una clave de 11 caracteres, entre letras y números.
 
 
