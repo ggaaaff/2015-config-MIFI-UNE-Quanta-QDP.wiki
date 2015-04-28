@@ -1,5 +1,5 @@
 
-## Introducción a la wiki para configurar el MiFi UNE Quanta QDP
+## Introducción a wiki para configuración del MiFi UNE Quanta QDP
 
 
 Hola, si no conoce o no recuerda la secuencia de pasos necesarios para configurar el equipo **MIFI UNE QUANTA QDP**, éstas indicaciones le ayudaran a salir de dudas.
@@ -12,9 +12,7 @@ Identificación de componentes del equipo (_basado en documentación oficial_):
 Indicaciones que permiten utilizar el equipo de manera estable, configurándolo desde cero.  
 * [[Conexión de administrador para configuración|indic_conex_admin]].  
 * [[Configuración desde CERO|indic_desde_cero]].  
-* [[Uso del MIFI UNE conectado a red de datos celular|indic_red_celular]].  
-* [[Uso del MIFI UNE como puente hacía la WIFI de la casa o trabajo|indic_puente_wifi]].  
-**[[Indice con otras indicaciones|indic_00_indicaciones#indicaciones]]**.
+**[[Indice a otras indicaciones|indic_00_indicaciones#indicaciones]]**.
 
 
 Información del proyecto:  
