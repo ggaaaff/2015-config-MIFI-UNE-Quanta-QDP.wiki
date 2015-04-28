@@ -12,13 +12,13 @@ Al activarlo el MIFI UNE se reinicia, espere un momento y vuelva a conectarse a 
 
 **Wi-Fi Mode Settings**
 
-Single Mode  
+_Single Mode_  
 Necesita que otros equipos tengan Internet al utilizar sólo la red de datos por celular (3G o 4G LTE).
 
-SSID1 & SSID2  
+_SSID1 & SSID2_  
 FALTA TEST
 
-SSID1 & Wi-Fi  
+_SSID1 & Wi-Fi_  
 RECOMENDADO. Necesita que otros equipos tengan Internet al utilizar la red de datos por celular (3G o 4G LTE) o por la WIFI de la casa o trabajo, si está disponible.
 
 **WLAN** en modo: ON.  
