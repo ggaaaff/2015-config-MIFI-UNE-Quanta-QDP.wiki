@@ -3,14 +3,14 @@
 Necesaria realizarla luego de un RESET o por ser nuevo el MIFI UNE.
 
 > IMPORTANTE: Recomendado sacar la SIM para evitar consumo de datos (por celular) no deseados.  
-> NOTA: Revise la sección: Error: Reference source not found.
+> NOTA: Revise la sección: [[Claves de referencia|indic_referencias]]
 
 
 -- Conectarse a la red WIFI generada por el MIFI UNE 
 
 
 -- Conectarse a la dirección para configurar el MIFI UNE  
-Siga las instrucciones en la sección: Error: Reference source not found.  
+Siga las instrucciones en la sección: [[Conexión de administrador para configuración|indic_conex_admin]]  
 Si la conexión es exitosa se abre automáticamente la página para configuración rápida u otra con la información de estado.
 
 
@@ -82,9 +82,9 @@ CAMBIO con WPA2-PSK(AES) por una clave de 11 caracteres, entre letras y números
 
 
 #### Conexión a red celular  
-Siga las instrucciones en sección: Error: Reference source not found.
+Siga las instrucciones en sección: [[Uso del MIFI UNE conectado a red de datos celular|indic_red_celular]]  
+
 
 
 #### Conexión a WIFI casa  
-Siga las instrucciones en sección: Error: Reference source not found.
-
+Siga las instrucciones en sección: [[Uso del MIFI UNE como puente hacía la WIFI de la casa o trabajo|indic_puente_wifi]]  
