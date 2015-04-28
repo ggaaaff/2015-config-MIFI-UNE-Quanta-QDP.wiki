@@ -5,8 +5,8 @@
 Hola, si no conoce o no recuerda la secuencia de pasos necesarios para configurar el equipo **MIFI UNE QUANTA QDP**, éstas indicaciones le ayudaran a salir de dudas.
 
 
-Identificación de componentes del equipo (_documentación oficial_):  
-* Descripción partes [[externas|guia_mifi_hardware#partes-externas]] e [[internas|guia_mifi_hardware#partes-internas]].  
+Identificación de componentes del equipo (_basado en documentación oficial_):  
+* Descripción [[partes externas e internas|guia_mifi_hardware]].  
 *  [[Configuración inicial|guia_mifi_software#gu%C3%ADa-r%C3%A1pida-mifi-une]].
 
 Indicaciones que permiten utilizar el equipo de manera estable, configurándolo desde cero.  
