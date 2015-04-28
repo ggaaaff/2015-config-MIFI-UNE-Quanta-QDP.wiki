@@ -17,7 +17,7 @@ Indicaciones que permiten utilizar el equipo de manera estable, configurándolo 
 
 Información del proyecto:  
 * [[Objetivos|proy_objetivos]] alcanzados.  
-* [[Personas|proy_colaboradores]] que han colaborado.  
+* [[Colaboradores|proy_colaboradores]] .  
 * [[Historial|proy_historial]] de sucesos.  
 
 
@@ -33,4 +33,4 @@ Modem Version : QDPB-Generic_M92153030_130801_RS001A
 Hardware Version : 2  
 Firmware Version : 01.00.06_0823  
 >> Equipo utilizado en pruebas comprado a finales del 2014, a través de MercadoLibre Colombia.  
-Pruebas en red celular 3G con chip micro SIM Tigo (Prepagada).  
+Pruebas en red celular 3G, con chip micro SIM Tigo (Prepagada).  
