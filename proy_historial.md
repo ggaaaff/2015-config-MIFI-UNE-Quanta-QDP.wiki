@@ -9,6 +9,11 @@ Yo ([[Gust AF|proy_colaboradores#gust-af]]) compré y configuré un equipo MIFI 
 > Para un paseo en familia CTG - CLO - CTG.
 
 Todo funcionó bien, pero pasaron tres meses y no lo he vuelto a usar.  
+
 Entonces decidí escribir las indicaciones para su configuración en un documento (formato LibreOffice).  
-Y luego lo adapté al formato wiki, como un test de la funcionalidad wiki en GitHub.
+-- A lo cual dediqué unas 20 horas desde 2015.04.01 a 2015.04.20 --
+
+Y luego adapté el documento al formato wiki, como un test de la funcionalidad wiki en GitHub.
+-- A lo cual dediqué unas 21 horas desde 2015.04.21 a 2015.04.28 --
+
 
