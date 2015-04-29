@@ -9,15 +9,19 @@ Identificación de componentes del equipo (_basado en documentación oficial_):
 * Descripción [[partes externas e internas|guia_mifi_hardware]].  
 *  [[Configuración inicial|guia_mifi_software#gu%C3%ADa-r%C3%A1pida-mifi-une]].
 
+
 Indicaciones que permiten utilizar el equipo de manera estable, configurándolo desde cero.  
 * [[Conexión de administrador para configuración|indic_conex_admin]].  
 * [[Configuración desde CERO|indic_desde_cero]].  
 **[[Indice a otras indicaciones|indic_00_indicaciones#indicaciones]]**.
 
 
+Enlaces a [[vídeos|vid_tutoriales]] realizados por otras personas (independientes al proyecto wiki).  
+
+
 Información del proyecto:  
 * [[Objetivos|proy_objetivos]] alcanzados.  
-* [[Colaboradores|proy_colaboradores]] .  
+* [[Colaboradores|proy_colaboradores]].  
 * [[Historial|proy_historial]] de sucesos.  
 
 
