@@ -2,12 +2,39 @@
 ## Vídeo Tutoriales
 
 
-### Proyectos independientes de ésta wiki
+### Proyectos independientes  
 
-Cada persona es independiente y responsable por el contenido en sus vídeos.
-
-
-#### Partes externas e internas
+> No relacionados con ésta wiki.  
+Cada persona es responsable por el contenido expuesto en sus vídeos.
 
 
-#### Configuraciones varias
+
+#### Muestra partes externas e internas
+
+- Unboxing & Review MiFi de UNE - Bentek [6m, 7800 views]  
+Published on Jul 28, 2014  
+https://www.youtube.com/watch?v=0wX9yHjdER4  
+-Con calma abre y describe lo que viene en la caja.  
+-Señala y explica partes externas.  
+-Describe iconos en pantalla y hace prueba de conexión con smartphone.  
+--En wiki desde: 2015.04.29  
+
+
+- WIFI 4G Quanta QDP - Mauricio Cabrera [4m, 2800 views]  
+Published on Jul 5, 2014  
+https://www.youtube.com/watch?v=GPONwofW8DY  
+-Empieza con el router desarmado, describe partes internas y da consejos del cuidado.  
+--En wiki desde: 2015.04.29  
+
+
+
+#### Indicaciones varias
+
+- Configuración MIFI Une LTE QUATA QDP - LearmTecnology [6m, 1500 views]   
+Published on Feb 6, 2015  
+https://www.youtube.com/watch?v=JXfyIn1DaGU  
+-Pasos para un RESET físico.  
+-En interfaz web: cambio nombre red WIFI y clave ADMIN.  
+--En wiki desde: 2015.04.29  
+--Positivo: Buena voz. Parece va a hacer otros vídeos.  
+
