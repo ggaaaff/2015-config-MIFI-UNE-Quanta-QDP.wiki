@@ -1,22 +1,25 @@
 ### Configuración desde CERO
 
-Necesaria realizarla luego de un RESET o por ser nuevo el MIFI UNE.
 
-> IMPORTANTE: Recomendado sacar la SIM para evitar consumo de datos (por celular) no deseados.  
-> NOTA: Revise la sección: [[Claves de referencia|indic_referencias]]
+Necesaria realizar, luego de un [[RESET|indic_reset_reboot]] o por ser nuevo el MIFI UNE.  
 
 
--- Conectarse a la red WIFI generada por el MIFI UNE 
+> NOTA: Revise la sección: [[Claves de referencia|indic_referencias]]  
+> IMPORTANTE: Recomendación, sacar la SIM para evitar consumo de datos (por celular) no deseados.  
 
 
--- Conectarse a la dirección para configurar el MIFI UNE  
+-- Conectarse a la red WIFI generada por el MIFI UNE. 
+
+
+-- Conectarse a la dirección para configurar el MIFI UNE.  
 Siga las instrucciones en la sección: [[Conexión de administrador para configuración|indic_conex_admin]]  
 Si la conexión es exitosa se abre automáticamente la página para configuración rápida u otra con la información de estado.
 
 
 -- http://192.168.0.1/device/lang.htm  
 Cambio a idioma inglés.  
-> Preferible, para evitar ver palabras en español mal escritas o mal traducidas.
+> Preferible, para evitar ver palabras en español mal escritas o mal traducidas.  
+Además todas las indicaciones utilizan los títulos de menús en inglés. 
 
 
 -- http://192.168.0.1/device/pwr_manag.htm  

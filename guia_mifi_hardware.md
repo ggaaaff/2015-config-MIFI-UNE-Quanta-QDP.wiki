@@ -90,18 +90,8 @@ Funciona en 4G LTE sólo en la banda 7 de CLARO / COMCEL.
 
 
 **Botón RESET**  
-Borra TODAS las configuraciones realizadas al aparato:  
-> IMPORTANTE: Recomiendo sacar la SIM para evitar consumo de datos (por celular) no deseados.  
-
-Con el MIFI UNE encendido:  
-Inserte en el orificio un objeto puntiagudo (clip o palillo).  
-Mantenga presionado unos segundos (menos de 10 segundos).  
-En la pantalla se verá un icono rojo y la palabra RESET.  
-Retire el objeto puntiagudo y espere que el equipo reinicie.  
-
-Luego podrá realizar lo que más le convenga:  
-Error: Reference source not found  
-Error: Reference source not found  
+Borra TODAS las configuraciones del equipo.  
+Más información en la sección: [[Uso de Reset y Reboot|indic_reset_reboot]].  
 
 
 **Batería Li-ion**  

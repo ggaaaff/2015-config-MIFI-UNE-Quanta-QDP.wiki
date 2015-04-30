@@ -4,14 +4,19 @@
 http://192.168.11.1/device/backup.htm
 
 
-#### Backup
+
+***
+
+#### BACKUP
 
 Guarda la configuración actual en un archivo.  
 
 * Elija un nombre significativo (por ejemplo: 2015-04-20-conf-mifi-une-quanta-qdp.sav) y el directorio donde se guardará.
 
 
-#### Restore
+***
+
+#### RESTORE
 
 * Con el botón CHOOSE se elije el directorio y archivo con la configuración correcta.
 

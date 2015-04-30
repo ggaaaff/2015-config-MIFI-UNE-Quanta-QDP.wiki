@@ -25,6 +25,5 @@ En las siguientes secciones de la wiki encuentra más información para configur
 ***
 
 > 
-* En todas las indicaciones se han usado los nombres de menús en inglés. Creo es más conciso y directo que el español en materia de indicaciones técnicas.  
-* Son necesarios conocimientos básicos en redes de computadoras, ya que se va a configurar un equipo tipo **router**.  
-
+* En todas las indicaciones se han usado los nombres de **menús en inglés**. Creo es más conciso y directo que el español en materia de indicaciones técnicas. --[[Gust AF|proy_colaboradores#gust-af]]  
+* Recomendable conocimientos básicos en redes de computadoras, ya que se va a configurar un equipo tipo **router**.  

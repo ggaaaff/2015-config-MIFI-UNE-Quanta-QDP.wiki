@@ -1,7 +1,7 @@
 
 ## Objetivos SI
 
-* Configuración inicial del MIFI UNE, por ser nuevo o luego de un RESET.
+* [[Configuración inicial|indic_desde_cero]] del MIFI UNE, por ser nuevo o luego de un [[RESET|indic_reset_reboot]].
 
 * [[INDICACIONES|indic_00_indicaciones]] para tareas básicas, para no matarse la cabeza recordando cómo hacerlas.
 

@@ -10,9 +10,9 @@ IMPORTANTE: Revisar la sección [[Claves de referencia|indic_referencias]].
 Usando la configuración WIFI o por un cable USB.
 
 * En el navegador web, abra la dirección para configurar el MIFI UNE:  
-Digite la dirección IP del equipo MIFI UNE, por ejemplo:  
-`Con la configuración de fábrica: ` http://192.168.0.1/  
-`O la recomendada para el usuario: ` http://192.168.11.1/  
-Digite el usuario y clave del administrador en el equipo MIFI UNE.
+-- Digite la dirección IP del equipo MIFI UNE, por ejemplo:  
+`Con IP de fábrica: ` http://192.168.0.1/  
+`Con IP indicada en ésta wiki: ` http://192.168.11.1/  
+-- Digite el usuario y clave del administrador en el equipo MIFI UNE.
 
 * Al haber una conexión exitosa, se abre automáticamente la página de STATUS o de configuración inicial.
