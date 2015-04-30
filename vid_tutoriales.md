@@ -30,6 +30,11 @@ https://www.youtube.com/watch?v=GPONwofW8DY
 
 #### Indicaciones varias
 
+- Quanta QDP en web de UNE.
+http://une.com.co/images/images/ayuda/Manuales/4glteune.swf
+-Cambio nombre red WIFI.
+--En wiki desde: 2015.04.30  
+
 - Configuración MIFI Une LTE QUATA QDP - LearmTecnology [6m, 1500 views]   
 Published on Feb 6, 2015  
 https://www.youtube.com/watch?v=JXfyIn1DaGU  
