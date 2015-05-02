@@ -1,6 +1,0 @@
-
-
-### Uso chip Tigo prepago
-
-
-
