@@ -9,6 +9,9 @@ _Utilizados nombres de menús en inglés y español._
 Los pasos son generales y aplican a cualquier operador.  
 > En algunos ejemplos se utilizan referencias a Tigo, ya que es la SIM que he tenido disponible para realizar las pruebas. --[[Gust AF|proy_colaboradores#gust-af]] 
 
+NOTA: Al final de la página encuentra detalles de códigos USSD para cada operador.
+
+
 
 ***
 
@@ -16,7 +19,7 @@ VERIFICACIÓN SIGUIENTES CONFIGURACIONES:
 
 -- Cerciorarse que el equipo MIFI UNE este bien configurado:  
 
-* Preguntándole a quien realizó la configuración.  
+* Preguntándole a quien le ayudó con la configuración.  
 * O bien realizándola por su cuenta, según [[las indicaciones|indic_00_indicaciones]] recomendadas en ésta wiki. 
 
 
@@ -118,7 +121,8 @@ Puede ser necesario hacer clic en el botón CONNECTED.
 ***
 
 A continuación un resumen de códigos USSD y enlaces a webs con información de planes Internet prepago.  
-> Si puedes, colabora a ampliar ésta sección. Compare detalles en un mensaje a la [[comunidad wiki|https://plus.google.com/communities/102160231354826702777]].  
+> Si puedes, colabora a ampliar ésta sección.  
+Comparte los detalles en un mensaje a la [[comunidad wiki|https://plus.google.com/communities/102160231354826702777]].  
 
 
 #### Códigos USSD por operador
@@ -145,7 +149,7 @@ http://www.tigo.com.co/personas/planes/internet-prepago
 http://www.tigo.com.co/personas/planes/internet-prepago/internet_en_tu_telefono  
 http://www.tigo.com.co/personas/diainternet-Tigo  
 
->> Sólo queda advertir que la gran cantidad de opciones en los anteriores enlaces, hace casi inmanejable la selección.  
+>> Sólo queda advertir que la gran cantidad de opciones en Tigo, hace casi inmanejable la selección.  
 
 
 
