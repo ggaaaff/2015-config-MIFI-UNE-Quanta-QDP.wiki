@@ -1,1 +1,1 @@
-[Comunidad](https://plus.google.com/communities/102160231354826702777)
+[Comunidad wiki](https://plus.google.com/communities/102160231354826702777)
