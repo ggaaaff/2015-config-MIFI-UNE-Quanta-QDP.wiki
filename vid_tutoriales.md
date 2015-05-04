@@ -1,6 +1,13 @@
 
 ## Vídeo Tutoriales
 
+Si al revisar los siguientes vídeos sigue necesitando ayuda...  
+
+* Continúe con las indicaciones para [[configurar|home]] el MIFI UNE.  
+* Si no haya las repuestas o mejor si se las ingenia para hallarlas, entonces [[compártalo|https://plus.google.com/communities/102160231354826702777]] con la comunidad.
+
+
+***
 
 ### Proyectos independientes  
 
@@ -42,4 +49,3 @@ https://www.youtube.com/watch?v=JXfyIn1DaGU
 -En interfaz web: cambio nombre red WIFI y clave ADMIN.  
 --En wiki desde: 2015.04.29  
 --Positivo: Buena voz. Parece va a hacer otros vídeos.  
-
