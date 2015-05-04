@@ -1,7 +1,7 @@
 
 ### INDICACIONES
 
-En las siguientes secciones de la wiki encuentra más información para configurar el equipo **MIFI UNE QUANTA QDP**.
+En las siguientes secciones de la wiki encuentra la información necesaria para configurar el equipo **MIFI UNE QUANTA QDP**.
 
 
 [[Claves de referencia|indic_referencias]]  
@@ -22,9 +22,9 @@ En las siguientes secciones de la wiki encuentra más información para configur
 [[Otras configuraciones|indic_otras]]  
 
 
-
 ***
 
 > 
-* En todas las indicaciones se han usado los nombres de **menús en inglés**. Creo es más conciso y directo que el español en materia de indicaciones técnicas. --[[Gust AF|proy_colaboradores#gust-af]]  
+* En todas las indicaciones se han usado los nombres de **menús en [[inglés|indic_otras]]**.  
+Opino que es más conciso y directo que el español en materia de indicaciones técnicas. --[[Gust AF|proy_colaboradores#gust-af]]  
 * Recomendable conocimientos básicos en redes de computadoras, ya que se va a configurar un equipo tipo **router**.  
