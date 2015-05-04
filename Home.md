@@ -2,22 +2,28 @@
 ## Introducción a wiki para configuración del MiFi UNE Quanta QDP
 
 
-Hola, si no conoce o no recuerda la secuencia de pasos necesarios para configurar el equipo **MIFI UNE QUANTA QDP**, éstas indicaciones le ayudaran a salir de dudas.
+### Conocer  
+
+Hola, para conocer las capacidades del **MIFI UNE QUANTA QDP** revise los siguientes [[vídeos|vid_tutoriales]].  
+_Realizados por personas independientes a éste proyecto wiki._
+
+Identificación de componentes del equipo.  _Basado en la documentación oficial._  
+* [[Descripción partes externas e internas|guia_mifi_hardware]].  
+* [[Configuración inicial|guia_mifi_software#gu%C3%ADa-r%C3%A1pida-mifi-une]].
 
 
-Identificación de componentes del equipo (_basado en documentación oficial_):  
-* Descripción [[partes externas e internas|guia_mifi_hardware]].  
-*  [[Configuración inicial|guia_mifi_software#gu%C3%ADa-r%C3%A1pida-mifi-une]].
 
+### Configurar  
 
 Indicaciones que permiten utilizar el equipo de manera estable, configurándolo desde cero.  
 * [[Conexión de administrador para configuración|indic_conex_admin]].  
 * [[Configuración desde CERO|indic_desde_cero]].  
+* [[Uso SIM prepago|indic_sim_prepago]].  
 **[[Indice a otras indicaciones|indic_00_indicaciones#indicaciones]]**.
 
 
-Enlaces a [[vídeos|vid_tutoriales]] realizados por otras personas (independientes al proyecto wiki).  
 
+### Proyecto
 
 Información del proyecto:  
 * [[Objetivos|proy_objetivos]] alcanzados.  
