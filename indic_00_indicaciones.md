@@ -9,10 +9,11 @@ En las siguientes secciones de la wiki encuentra más información para configur
 [[Conexión de administrador para configuración|indic_conex_admin]]  
 [[Dudas con la configuración del MIFI UNE|indic_dudas]]  
 
-[[Configuración desde CERO|indic_desde_cero]]  
+**[[Configuración desde CERO|indic_desde_cero]]**  
 [[Uso del MIFI UNE conectado a red de datos celular|indic_red_celular]]  
 [[Uso del MIFI UNE como puente hacía la WIFI de la casa o trabajo|indic_puente_wifi]]  
 
+**[[Uso SIM prepago|indic_sim_prepago]]**  
 [[Revisión información de estado (STATUS)|indic_status]]  
 
 [[Aplicar configuración guardada en archivo|indic_config_archivo]]  
