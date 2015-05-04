@@ -1,32 +1,23 @@
 
-### Uso chip Tigo PREPAGO
+### Uso SIM prepago
 
-Importante revisar estas indicaciones cada vez que necesite activar un plan Internet prepago Tigo.  
+Importante revisar esta lista de chequeo cuando necesite activar un plan Internet prepago.  
 
 > Ésta guía requiere menos destrezas tecnológicas que la configuración inicial.   
-_Se colocan los nombres de menús en inglés y español._ 
+_Utilizados nombres de menús en inglés y español._ 
 
-
-***
-
-Puede consultar **TODOS** los PLANES INTERNET PREPAGO de Tigo, acá:  
-http://www.tigo.com.co/personas/planes/internet-prepago
-
-> Algunos planes con paquetes **Internet Total** y suscripciones:  
-http://www.tigo.com.co/personas/planes/internet-prepago/internet_en_tu_telefono  
-http://www.tigo.com.co/personas/diainternet-Tigo  
->> Sólo queda advertir que la gran cantidad de opciones en los anteriores enlaces, hace casi inmanejable la selección.  
+Los pasos son generales y aplican a cualquier operador.  
+> En algunos ejemplos se utilizan referencias a Tigo, ya que es la SIM que he tenido disponible para realizar las pruebas. --[[Gust AF|proy_colaboradores#gust-af]] 
 
 
 ***
 
 VERIFICACIÓN SIGUIENTES CONFIGURACIONES:  
 
-
 -- Cerciorarse que el equipo MIFI UNE este bien configurado:  
 
 * Preguntándole a quien realizó la configuración.  
-* O bien realizándola por su cuenta, según [[las indicaciones|indic_00_indicaciones]] recomendadas. 
+* O bien realizándola por su cuenta, según [[las indicaciones|indic_00_indicaciones]] recomendadas en ésta wiki. 
 
 
 
@@ -55,7 +46,7 @@ http://192.168.11.1/app/statistics.htm
 
 
 
--- Cerciorarse que el MIFI UNE tenga insertada una **SIM Tigo**.
+-- Cerciorarse que el MIFI UNE tenga insertada una **SIM prepago**.
 
 
 -- Verifica SIM activa y saldo.
@@ -120,3 +111,45 @@ _Connection Status_
 Cuando vaya a utiliza la red celular asegurarse que se encuentre conectado (**Connected**).  
 Puede ser necesario hacer clic en el botón CONNECTED.  
 > Si no necesita la red celular por un tiempo, asegurarse de desconectarlo (**Disconnected**) 
+
+
+
+
+***
+
+A continuación un resumen de códigos USSD y enlaces a webs con información de planes Internet prepago.  
+> Si puedes, colabora a ampliar ésta sección. Compare detalles en un mensaje a la [[comunidad wiki|https://plus.google.com/communities/102160231354826702777]].  
+
+
+#### Códigos USSD por operador
+
+**Tigo**  
+*10# Consulta [[Saldo Prepago|http://conoce.tigo.co/knowledgebase/articles/259255--c%C3%B3mo-consulto-mi-saldo-prepago]].  
+*111# [[Compra|http://conoce.tigo.co/knowledgebase/articles/259259--qu%C3%A9-puedo-hacer-por-el-111]] de paquetes Internet y otros.
+
+
+**Claro**  
+*103# Consulta [[Saldo Prepago|http://www.claro.com.co/wps/portal/co/pc/personas/movil/prepago/planesytarifas/cons-saldo#01-cons saldo]].  
+*611# Compra de paquetes Internet y otros.
+
+
+
+
+#### Planes Internet prepago
+
+
+**Tigo**  
+http://www.tigo.com.co/personas/planes/internet-prepago
+
+> Planes con paquetes **Internet Total** y suscripciones:  
+http://www.tigo.com.co/personas/planes/internet-prepago/internet_en_tu_telefono  
+http://www.tigo.com.co/personas/diainternet-Tigo  
+
+>> Sólo queda advertir que la gran cantidad de opciones en los anteriores enlaces, hace casi inmanejable la selección.  
+
+
+
+**Claro**  
+http://www.claro.com.co/wps/portal/co/pc/personas/internet/internet-movil#03-Prepago
+
+
