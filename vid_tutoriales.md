@@ -4,7 +4,7 @@
 Si al revisar los siguientes vídeos sigue necesitando ayuda...  
 
 * Continúe con las indicaciones para [[configurar|home]] el MIFI UNE.  
-* Si no haya las repuestas o mejor si se las ingenia para hallarlas, entonces [[compártalo|https://plus.google.com/communities/102160231354826702777]] con la comunidad.
+* Si no haya las repuestas o mejor si se las ingenia para hallarlas, entonces por favor [[compártalo|https://plus.google.com/communities/102160231354826702777]] con la comunidad.
 
 
 ***
