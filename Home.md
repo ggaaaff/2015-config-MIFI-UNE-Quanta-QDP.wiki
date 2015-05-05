@@ -6,7 +6,7 @@
 
 Hola, para conocer las capacidades del **MIFI UNE QUANTA QDP** revise los siguientes [[vídeos|vid_tutoriales]].  _Realizados por personas independientes a éste proyecto wiki._
 
-Identificación de componentes del equipo.  _Basado en la documentación oficial._  
+Continúe con la identificación de los componentes.  _Basado en la documentación oficial._  
 * [[Descripción partes externas e internas|guia_mifi_hardware]].  
 * [[Configuración inicial|guia_mifi_software#gu%C3%ADa-r%C3%A1pida-mifi-une]].
 
@@ -18,7 +18,7 @@ Indicaciones que permiten utilizar el equipo de manera estable, configurándolo 
 * [[Conexión de administrador para configuración|indic_conex_admin]].  
 * [[Configuración desde CERO|indic_desde_cero]].  
 * [[Uso SIM prepago|indic_sim_prepago]].  
-**[[Indice a todas las configuraciones|indic_00_indicaciones#indicaciones]]**.
+**[[Índice a todas las configuraciones|indic_00_indicaciones#indicaciones]]**.
 
 
 
@@ -27,6 +27,7 @@ Indicaciones que permiten utilizar el equipo de manera estable, configurándolo 
 Información del proyecto:  
 * [[Objetivos|proy_objetivos]] alcanzados.  
 * [[Colaboradores|proy_colaboradores]].  
+* [Comunidad](https://plus.google.com/communities/102160231354826702777).
 * [[Historial|proy_historial]] de sucesos.  
 
 
