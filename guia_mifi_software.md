@@ -30,10 +30,10 @@ Cuando estés conectado a tu MIFI UNE digita en tu navegador la siguiente direcc
 http://192.168.0.1
 
 Digita estos datos:  
-> Usuario: admin  
-Contraseña: Adm!nLT3\*  
+`Usuario: admin`  
+`Contraseña: Adm!nLT3\*`  
 
-Ingresa a la opción “Configurar WIFI”.
+Ingresa a la opción "Configurar WIFI".
 
 Puedes modificar el nombre de la red y la clave de WIFI; ésta última deberá ser de al menos 8 caracteres entre letras y números.
 
@@ -63,8 +63,8 @@ El MIFI UNE tiene un modo de operación HOTSPOT WIFI que te permitirá adicionar
 * Cuando estés conectado a tu MIFI UNE, ingresa a la página de configuración abriendo un navegador:  
 Digita la dirección http://192.168.0.1  
 Digita estos datos:  
-> Usuario: admin  
-Contraseña: Adm!nLT3*  
+` Usuario: admin`  
+`Contraseña: Adm!nLT3*`  
 
 
 * Selecciona la opción “Configurar Red / Modo WIFI”.  
