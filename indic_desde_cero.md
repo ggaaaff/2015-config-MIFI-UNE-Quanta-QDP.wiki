@@ -13,7 +13,7 @@ Necesaria realizar, luego de un [[RESET|indic_reset_reboot]] o por ser nuevo el 
 ***
 
 > IMPORTANTE: Recomendación, saque la SIM para evitar consumo de datos (por celular) no deseados.  
-_Más adelante se indica cuando introducirla._  
+Instrucciones en las [[partes internas|guia_mifi_hardware#partes-internas]].
 
 
 -- Conectarse a la red WIFI generada por el MIFI UNE.  
