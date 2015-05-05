@@ -1,14 +1,23 @@
 ### Configuración desde CERO
 
-
 Necesaria realizar, luego de un [[RESET|indic_reset_reboot]] o por ser nuevo el MIFI UNE.  
 
 
-> NOTA: Revise la sección: [[Claves de referencia|indic_referencias]]  
-> IMPORTANTE: Recomendación, sacar la SIM para evitar consumo de datos (por celular) no deseados.  
+***
+> 
+* Ésta sección pertenece al [[proyecto wiki|home]], donde encuentra [[más indicaciones|indic_00_indicaciones]] para configurar el [[MIFI UNE|guia_mifi_hardware]].  
+* Si al leer y/o seguir las indicaciones, encuentra que no le sirven... por favor indique más detalles de su duda a la [comunidad](https://plus.google.com/communities/102160231354826702777).
 
 
--- Conectarse a la red WIFI generada por el MIFI UNE. 
+
+***
+
+> IMPORTANTE: Recomendación, saque la SIM para evitar consumo de datos (por celular) no deseados.  
+_Más adelante se indica cuando introducirla._  
+
+
+-- Conectarse a la red WIFI generada por el MIFI UNE.  
+NOTA: Revise la sección: [[Claves de referencia|indic_referencias]]  
 
 
 -- Conectarse a la dirección para configurar el MIFI UNE.  
@@ -18,8 +27,9 @@ Si la conexión es exitosa se abre automáticamente la página para configuraci�
 
 -- http://192.168.0.1/device/lang.htm  
 Cambio a idioma inglés.  
-> Preferible, para evitar ver palabras en español mal escritas o mal traducidas.  
-Además todas las indicaciones utilizan los títulos de menús en inglés. 
+> 
+En todas las indicaciones se han usado los nombres de **menús en inglés**.  
+Opino que es más conciso y directo que el español en materia de indicaciones técnicas. --[[Gust AF|proy_colaboradores#gust-af]]  
 
 
 -- http://192.168.0.1/device/pwr_manag.htm  
@@ -31,33 +41,14 @@ El modo se activa cuando no hay equipos conectados a la WIFI del MIFI UNE.
 > NOTA: para reactivar el MIFI UNE basta con presionar el botón de encendido.
 
 
+
 -- http://192.168.0.1/device/sys_manag.htm  
 CAMBIO contraseña (password) para el usuario administrador del MIFI UNE.  
 OPCIONAL cambio usuario (username).  
 
 
--- http://192.168.0.1/network/lan_setup.htm  
-CAMBIO dirección IP para red WIFI generada por el MIFI UNE.  
 
-Cambie los valores necesarios y al final presione el botón APPLY.  
-Espere un momento y vuelva a conectarse usando la nueva dirección IP.  
-> NOTA: Si tiene problemas para volver a conectarse con la dirección de configuración; conecte a otra WIFI y luego a la del MIFI UNE. O apague y encienda la WIFI y verifique que se conecta a la red WIFI generada por el MIFI UNE.
-
-
-**Network Setup - Local IP Address**  
-CAMBIE la dirección IP a una por ejemplo: 192.168.**11.1**  
-> Mantener el número 192.168, ya que así la identifica como una red en el rango de IP privadas.  
-Tal como explican acá: http://es.wikipedia.org/wiki/Red_privada
-
-
-**DHCP Setup**  
-Juegue con estos rangos si sabe lo que hace, si no sabe... ni los vea!  
-Ejemplo valores predeterminados.  
-`DHCP Server: Enabled`  
-`Number of Address: 64`  
-
-
--- http://192.168.11.1/wifi/ssid1.htm  
+-- http://192.168.0.1/wifi/ssid1.htm  
 Cambie los valores necesarios (para nombre y clave de la WIFI) y al final presione el botón APPLY.  
 Espere un momento y vuelva a conectarse a la nueva WIFI.
 
@@ -84,9 +75,35 @@ _Security Key_
 CAMBIO con WPA2-PSK(AES) por una clave de 11 caracteres, entre letras y números.
 
 
+
+-- http://192.168.0.1/network/lan_setup.htm  
+CAMBIO dirección IP para red WIFI generada por el MIFI UNE.  
+
+Cambie los valores necesarios y al final presione el botón APPLY.  
+Espere un momento y vuelva a conectarse usando la nueva dirección IP.  
+> NOTA: Si tiene problemas para volver a conectarse con la dirección de configuración; conecte a otra WIFI y luego a la del MIFI UNE. O apague y encienda la WIFI y verifique que se conecta a la red WIFI generada por el MIFI UNE.
+
+
+**Network Setup - Local IP Address**  
+CAMBIE la dirección IP a una por ejemplo: 192.168.**11.1**  
+> Mantener el número 192.168, ya que así la identifica como una red en el rango de IP privadas.  
+Tal como explican acá: http://es.wikipedia.org/wiki/Red_privada
+
+
+**DHCP Setup**  
+Juegue con estos rangos si sabe lo que hace, si no sabe... ni los vea!  
+Ejemplo valores predeterminados.  
+`DHCP Server: Enabled`  
+`Number of Address: 64`  
+
+
+
+***
+
 #### Conexión a red celular  
 Siga las instrucciones en sección: [[Uso del MIFI UNE conectado a red de datos celular|indic_red_celular]]  
 
+Luego si lo necesita, siga las instrucciones en sección: [[Uso SIM prepago|indic_sim_prepago]]
 
 
 #### Conexión a WIFI casa  
