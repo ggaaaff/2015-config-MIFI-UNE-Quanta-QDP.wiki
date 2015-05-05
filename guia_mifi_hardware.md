@@ -38,7 +38,7 @@ Si el equipo está en la red 3G y se presiona dos veces seguidas, el MIFI UNE re
 
 **Tarjeta micro SD**  
 Para usar como recurso de red compartido.  
-> NOTA: revisar la sección: Error: Reference source not found
+> NOTA: revisar la sección: [[Uso tarjeta micro SD como recurso de red compartido|indic_tarjeta_sd]] 
 
 
 **Puerto micro USB**  
@@ -91,7 +91,7 @@ Funciona en 4G LTE sólo en la banda 7 de CLARO / COMCEL.
 
 **Botón RESET**  
 Borra TODAS las configuraciones del equipo.  
-Más información en la sección: [[Uso de Reset y Reboot|indic_reset_reboot]].  
+Más información en la sección: [[Uso de Reset y Reboot|indic_reset_reboot]]  
 
 
 **Batería Li-ion**  
