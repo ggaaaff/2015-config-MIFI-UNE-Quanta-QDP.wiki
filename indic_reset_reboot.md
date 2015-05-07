@@ -14,7 +14,7 @@ Borra TODAS las configuraciones actuales y restablece las iniciales de fabrica.
 > IMPORTANTE: Recomendación, saque la SIM para evitar consumo de datos (por celular) no deseados.  
 Instrucciones en las [[partes internas|guia_mifi_hardware#partes-internas]].
 
-Hay dos maneras de realizarlo:  
+:black_large_square: -- Hay dos maneras de realizarlo:  
 * Por hardware con el botón RESET, en el interior del equipo.  
 Con el MIFI UNE encendido:  
 > 
@@ -29,7 +29,7 @@ Retire el objeto puntiagudo y espere que el equipo reinicie.
 `Con IP indicada en ésta wiki: ` http://192.168.11.1/device/reset_default.htm  
 
 
-Luego podrá realizar lo que más le convenga:  
+:black_large_square: -- Luego podrá realizar lo que más le convenga:  
 [[Configuración desde CERO|indic_desde_cero]]  
 [[Aplicar configuración guardada en archivo|indic_config_archivo]]  
 
@@ -41,7 +41,7 @@ Luego podrá realizar lo que más le convenga:
 
 Reinicia el equipo MIFI UNE: lo apaga y enciende.  
 
-En opción de configuración REBOOT, en la dirección:  
+:black_large_square: -- Usar opción REBOOT, en la dirección:  
 `Con IP de fábrica: ` http://192.168.0.1/device/reset_default.htm  
 `Con IP indicada en ésta wiki: ` http://192.168.11.1/device/reset_default.htm  
 
