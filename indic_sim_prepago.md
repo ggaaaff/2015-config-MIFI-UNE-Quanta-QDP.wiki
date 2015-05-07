@@ -9,7 +9,7 @@ _Utilizados nombres de menús en inglés y español._
 Los pasos son generales y aplican a cualquier operador.  
 > En algunos ejemplos se utilizan referencias a Tigo, ya que es la SIM que he tenido disponible para realizar las pruebas. --[[Gust AF|proy_colaboradores#gust-af]] 
 
-NOTA: Al final de la página encuentra detalles de códigos USSD para cada operador.
+NOTA: Al final de la página encuentra códigos USSD para cada operador.
 
 
 
@@ -17,14 +17,14 @@ NOTA: Al final de la página encuentra detalles de códigos USSD para cada opera
 
 VERIFICACIÓN SIGUIENTES CONFIGURACIONES:  
 
--- Cerciorarse que el equipo MIFI UNE este bien configurado:  
+:black_large_square: -- Cerciorarse que el equipo MIFI UNE este bien configurado:  
 
 * Preguntándole a quien le ayudó con la configuración.  
 * O bien realizándola por su cuenta, según [[las indicaciones|indic_00_indicaciones]] recomendadas en ésta wiki. 
 
 
 
--- http://192.168.11.1/status/info.htm  
+:black_large_square: -- http://192.168.11.1/status/info.htm  
 Desconexión de la red celular.
 
 **LTE Connection**  
@@ -33,7 +33,7 @@ Asegurarse que se encuentre desconectado (**Disconnected**).
 > Más tarde se procede a la conexión, esto para evitar gasto de dinero o carga del plan.  
 
 
--- http://192.168.11.1/app/statistics_setup.htm  
+:black_large_square: -- http://192.168.11.1/app/statistics_setup.htm  
 Información importante de estadísticas por consumo de datos. 
 
 **Quota**  
@@ -49,21 +49,21 @@ http://192.168.11.1/app/statistics.htm
 
 
 
--- Cerciorarse que el MIFI UNE tenga insertada una **SIM prepago**.
+:black_large_square: -- Cerciorarse que el MIFI UNE tenga insertada una **SIM prepago**.
 
 
--- Verifica SIM activa y saldo.
+:black_large_square: -- Verifica SIM activa y saldo.
 
 http://192.168.11.1/app/ussd.htm  
 Para consulta de saldo Tigo, escriba el código: *10#  
 Luego clic en botón SEND y espere unos segundos por la respuesta.   
 
 
--- Compra/ Activación paquetes Internet prepago.  
+:black_large_square: -- Compra/ Activación paquetes Internet prepago.  
 Tiene dos formas de realizarlo, usando mensajes de texto (SMS) o códigos USSD.
 
 
-http://192.168.11.1/app/ussd.htm  
+:white_small_square: http://192.168.11.1/app/ussd.htm  
 Para consultar y comprar el plan Tigo que más le convenga escriba el código: *111#  
 Luego clic en botón SEND y espere unos segundos por la respuesta.   
 Luego siga las instrucciones del menú en pantalla para compra de paquetes Internet.  
@@ -72,19 +72,18 @@ Luego siga las instrucciones del menú en pantalla para compra de paquetes Inter
 6.Favoritos 7.Promociones 8.MiCuenta 9.Servicios  
 
 
-http://192.168.11.1/app/sms_compose.htm  
+:white_small_square: http://192.168.11.1/app/sms_compose.htm  
 También puede escribir mensajes de texto (SMS).  
 > Utilice la siguiente dirección para leer todos los SMS que reciba.  
 http://192.168.11.1/app/sms_inbox.htm  
 
 Ejemplos de paquetes Internet prepago Tigo a la fecha (2015/05/02):  
-> 
-* Internet Total Hora o 40MB  ($999)  
+> * Internet Total Hora o 40MB  ($999)  
 SMS gratuito con la palabra HORA al 201.  
 http://www.tigo.com.co/node/16711  
 
 > * Internet Total Día 200 MB ($3.700)  
-SMS gratuito con la palabra DIA al 201.   
+SMS gratuito con la palabra DIA al 201.  
 http://www.tigo.com.co/node/16708  
 Hasta las 11:59pm del **tercer día** a partir de la fecha y confirmación de la activación o hasta que se consuman los recursos. 
 
@@ -94,7 +93,7 @@ http://www.tigo.com.co/node/17668
 
 
 
--- http://192.168.11.1/network/lte_setup.htm  
+:black_large_square: -- http://192.168.11.1/network/lte_setup.htm  
 Configuración de la auto conexión a la red celular.  
 
 **Auto Connect**  
@@ -106,7 +105,7 @@ Quitar o dejar la marca, depende de la cantidad de tiempo o datos (es decir dine
 > IMPORTANTE: **AL FINALIZAR el saldo del plan prepago, recomiendo: quitar la marca.** 
 
 
--- http://192.168.11.1/status/info.htm  
+:black_large_square: -- http://192.168.11.1/status/info.htm  
 Conexión de la red celular.
 
 **LTE Connection**  
@@ -121,7 +120,7 @@ Puede ser necesario hacer clic en el botón CONNECTED.
 ***
 
 A continuación un resumen de códigos USSD y enlaces a webs con información de planes Internet prepago.  
-> Si puedes, colabora a ampliar ésta sección.  
+> Puedes ayudar a ampliar ésta sección.  
 Comparte los detalles en un mensaje a la [[comunidad wiki|https://plus.google.com/communities/102160231354826702777]].  
 
 
