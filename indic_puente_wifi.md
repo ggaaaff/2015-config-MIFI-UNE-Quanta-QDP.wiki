@@ -1,8 +1,8 @@
 
 ### Uso del MIFI UNE como puente hacía la WIFI de la casa o trabajo
 
-La idea es usar la capacidad y velocidad de la red WIFI de la casa, trabajo, etc.  
-> No es necesario que esté conectado a una red de datos celular (3G o 4G), tenga cobertura o tenga una SIM insertada.
+El objetivo es usar la capacidad y velocidad de la red WIFI de la casa, trabajo, etc.  
+> No es necesario estar conectado a una red de datos celular (3G o 4G), tener cobertura o una SIM insertada.
 
 Escenarios de ejemplo:  
 > 
@@ -14,7 +14,7 @@ Visita otra ciudad (donde Juaco) y quiere conectar su laptop, dos tablets y el s
 
 VERIFICACIÓN SIGUIENTES CONFIGURACIONES:
 
--- http://192.168.11.1/network/wl_setting.htm  
+:black_large_square: -- http://192.168.11.1/network/wl_setting.htm  
 Activación del modo HOTSPOT WIFI.
 
 **Wi-Fi Mode Settings**  
@@ -25,7 +25,7 @@ Uso modo ON para activar la red WIFI generada por el MIFI UNE.
 Uso modo OFF para desactivar la red WIFI, pero puede conectarse al MIFI UNE usando el puerto USB.
 
 
--- http://192.168.11.1/network/wl_profile.htm  
+:black_large_square: -- http://192.168.11.1/network/wl_profile.htm  
 Conexión a la WIFI de la casa o trabajo.
 
 **Profile Management**  
@@ -39,7 +39,7 @@ Seleccione su WIFI en el icono debajo de la columna CONFIGURE.
 Escriba su clave (Security Key) para la WIFI, espere un momento y ya tendrá Internet.
 
 
--- http://192.168.11.1/status/info.htm  
+:black_large_square: -- http://192.168.11.1/status/info.htm  
 Revisión de información de estado.
 
 **WAN Wi-Fi Connection**
@@ -63,5 +63,5 @@ _Client Count_
 Número de equipos conectados a la WIFI del MIFI UNE.
 
 
--- A partir de éste momento los equipos (computador, tablet, smartphone, nevera, etc) que conecte al MIFI UNE tienen la posibilidad de acceso a Internet.
+:white_large_square: -- A partir de éste momento los equipos (computador, tablet, smartphone, nevera, etc) que conecte al MIFI UNE tienen la posibilidad de acceso a Internet.
 
