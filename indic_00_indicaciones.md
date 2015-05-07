@@ -1,5 +1,5 @@
 
-### INDICACIONES
+## INDICACIONES
 
 En las siguientes secciones de la wiki encuentra la información necesaria para configurar el equipo **MIFI UNE QUANTA QDP**.
 

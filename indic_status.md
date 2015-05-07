@@ -22,7 +22,7 @@ Son los datos de la red WIFI creada por el MIFI UNE.
 -- http://192.168.11.1/network/wl_setting.htm
 
 **Wi-Fi Mode Settings**  
-Modo de selección para uso de solo red de datos celular (Single Mode ), o red de datos celular más WIFI de la casa o trabajo (SSID1 & Wi-Fi ) o esta otra (SSID1 & SSID2 ).
+Modo de selección para uso de solo red de datos celular (Single Mode), o red de datos celular más WIFI de la casa o trabajo (SSID1 & Wi-Fi) o esta otra (SSID1 & SSID2).
 
 **WLAN**  
 Modo de selección que activa o desactiva la red WIFI creada por el MIFI UNE.

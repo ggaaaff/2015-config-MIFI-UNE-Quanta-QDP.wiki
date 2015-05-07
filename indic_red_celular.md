@@ -60,12 +60,12 @@ http://192.168.11.1/app/sms_inbox.htm
 
 http://192.168.11.1/app/ussd.htm  
 > Por ejemplo con Tigo:  
-*10# Consulta Saldo Prepago.  
-*111# Compra de paquetes Internet y otros.
+ \*10# Consulta Saldo Prepago.  
+ \*111# Compra de paquetes Internet y otros.
 
 > Por ejemplo con Claro:  
-*103# Consulta Saldo Prepago.  
-*611# Compra de paquetes Internet y otros.
+ \*103# Consulta Saldo Prepago.  
+ \*611# Compra de paquetes Internet y otros.
 
 
 -- http://192.168.11.1/app/statistics_setup.htm  

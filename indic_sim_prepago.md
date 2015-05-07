@@ -128,13 +128,13 @@ Comparte los detalles en un mensaje a la [[comunidad wiki|https://plus.google.co
 #### Códigos USSD por operador
 
 **Tigo**  
-*10# Consulta [[Saldo Prepago|http://conoce.tigo.co/knowledgebase/articles/259255--c%C3%B3mo-consulto-mi-saldo-prepago]].  
-*111# [[Compra|http://conoce.tigo.co/knowledgebase/articles/259259--qu%C3%A9-puedo-hacer-por-el-111]] de paquetes Internet y otros.
+\*10# Consulta [[Saldo Prepago|http://conoce.tigo.co/knowledgebase/articles/259255]].  
+\*111# [[Compra|http://conoce.tigo.co/knowledgebase/articles/259259]] de paquetes Internet y otros.
 
 
 **Claro**  
-*103# Consulta [[Saldo Prepago|http://www.claro.com.co/wps/portal/co/pc/personas/movil/prepago/planesytarifas/cons-saldo#01-cons saldo]].  
-*611# Compra de paquetes Internet y otros.
+\*103# Consulta [[Saldo Prepago|http://www.claro.com.co/wps/portal/co/pc/personas/movil/prepago/planesytarifas/cons-saldo#01-cons saldo]].  
+\*611# Compra de paquetes Internet y otros.
 
 
 

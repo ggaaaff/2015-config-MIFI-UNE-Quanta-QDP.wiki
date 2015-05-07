@@ -14,7 +14,7 @@
 
 ***
 
-### Nuevos Colaboradores
+#### Nuevos Colaboradores
 
 Toda colaboración con correcciones o nuevas indicaciones es bienvenida.  
 Sólo es necesaria una buena motivación por el trabajo voluntario y comunitario.  

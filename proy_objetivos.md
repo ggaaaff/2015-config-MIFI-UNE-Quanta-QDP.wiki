@@ -1,5 +1,7 @@
 
-## Objetivos SI
+## Proyecto  
+
+### Objetivos SI  
 
 * [[Configuración inicial|indic_desde_cero]] del MIFI UNE, por ser nuevo o luego de un [[RESET|indic_reset_reboot]].
 
@@ -7,7 +9,7 @@
 
 
 
-## Objetivos NO
+### Objetivos NO
 
 * NO HAY Indicaciones paso a paso con cada diminuto detalles.
 

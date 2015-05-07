@@ -1,4 +1,9 @@
+
+
+***  
+
 Tips varios. Sección oculta. 2015.05.06
+
 
 
 ### Wiki GitHub
@@ -36,20 +41,42 @@ http://www.emoji-cheat-sheet.com/
 :large_blue_circle:
 
 
+
+
 #### PANDOC 
 
 Tool en Linux, pasa de ODT a formato markdown.  
 http://pandoc.org/README.html
 
+
+
 EJEMPLO USO:  
-Destino markdown y origen HTML:  
-`pandoc input.html -t markdown_github -o output`
+
+* Destino markdown y origen HTML:  
+`pandoc input.html -t markdown_github -o output`  
 
 
-To convert it to HTML, use this command:  
-`pandoc test1.md -f markdown -t html -s -o test1.html`
-> 
+* To convert it to HTML, use this command:  
+`pandoc test1.md -f markdown -t html -s -o test1.html`  
+>  
 The filename test1.md tells pandoc which file to convert.  
 The -s option says to create a “standalone” file, with a header and footer, not just a fragment.  
 And the -o test1.html says to put the output in the file test1.html.  
+
+
+
+EXPORTAR WIKI A ÚNICO ARCHIVO:  
+
+IMPORTANTE: Posible pérdida de: formato, enlaces a secciones internas, información clave y otras más. Ya que la conversión es _automágica_.  
+
+* De formato wiki-github a LibreOffice, para corrección de encabezados:  
+pandoc --standalone --output output.odt --to odt  --from markdown_github INPUT_FILES_01.md
+
+* De formato wiki-github a HTML5:  
+pandoc --standalone --output output.html --to html5  --from markdown_github INPUT_FILES_01.md
+
+
+> Las 21 páginas de la wiki (a fecha 2015.05.07):  
+Home.md  vid_tutoriales.md  guia_mifi_hardware.md  guia_mifi_software.md  indic_00_indicaciones.md  indic_referencias.md  indic_conex_admin.md  indic_dudas.md  indic_desde_cero.md  indic_red_celular.md  indic_puente_wifi.md  indic_sim_prepago.md  indic_status.md  indic_config_archivo.md  indic_tarjeta_sd.md  indic_reset_reboot.md  indic_otras.md  proy_objetivos.md  proy_colaboradores.md  proy_historial.md  zz_trucos.md  
+
 
