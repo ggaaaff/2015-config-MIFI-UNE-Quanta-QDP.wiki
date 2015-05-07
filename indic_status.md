@@ -4,7 +4,7 @@
 Verifica lo que está y no está conectado en un determinado momento.
 
 
--- http://192.168.11.1/status/info.htm
+:white_large_square: -- http://192.168.11.1/status/info.htm
 
 **LTE Connection**  
 Indicador para todas las conexiones de datos por celular: 3G y 4G LTE.
@@ -19,7 +19,7 @@ Datos de conexión con la red WIFI de la casa, trabajo, etc.
 Son los datos de la red WIFI creada por el MIFI UNE.
 
 
--- http://192.168.11.1/network/wl_setting.htm
+:white_large_square: -- http://192.168.11.1/network/wl_setting.htm
 
 **Wi-Fi Mode Settings**  
 Modo de selección para uso de solo red de datos celular (Single Mode), o red de datos celular más WIFI de la casa o trabajo (SSID1 & Wi-Fi) o esta otra (SSID1 & SSID2).
@@ -28,11 +28,11 @@ Modo de selección para uso de solo red de datos celular (Single Mode), o red de
 Modo de selección que activa o desactiva la red WIFI creada por el MIFI UNE.
 
 
--- http://192.168.11.1/app/statistics.htm  
+:white_large_square: -- http://192.168.11.1/app/statistics.htm  
 Cantidad de datos celular (recibidos y transmitidos) en el día, semana y mes.
 
 
--- http://192.168.11.1/device/about.htm
+:white_large_square: -- http://192.168.11.1/device/about.htm
 
 **IMEI, SIM IMSI**  
 Varios seriales.
@@ -44,6 +44,6 @@ Porcentaje de batería disponible.
 Tiempo transcurrido desde que se encendió el MIFI UNE.
 
 
--- http://192.168.11.1/device/sys_log.htm  
+:white_large_square: -- http://192.168.11.1/device/sys_log.htm  
 Revisión de mensajes de error y sistema, que pueden ser filtrados en varias categorías.
 
