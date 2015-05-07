@@ -6,7 +6,7 @@ Tipo de uso básico para el cual se ha invertido en la compra del equipo.
 VERIFICACIÓN SIGUIENTES CONFIGURACIONES:
 
 
--- http://192.168.11.1/network/wl_setting.htm  
+:black_large_square: -- http://192.168.11.1/network/wl_setting.htm  
 Escoja el modo de uso.  
 Al activarlo el MIFI UNE se reinicia, espere un momento y vuelva a conectarse a la WIFI del MIFI UNE.
 
@@ -27,7 +27,7 @@ Uso modo OFF para desactivar la red WIFI, pero puede conectarse al MIFI UNE usan
 
 
 
--- http://192.168.11.1/network/lte_setup.htm  
+:black_large_square: -- http://192.168.11.1/network/lte_setup.htm  
 Cambio configuración para red celular.
 
 **Auto Connect**  
@@ -46,11 +46,11 @@ O seleccione 3G/2G o 4G si alguno de estas es su preferida.
 Recomiendo: dejar en SELECTION.
 
 
--- INSERTE una micro SIM  
+:black_large_square: -- INSERTE una micro SIM  
 De cualquier operador para conectarse con datos 3G o una de CLARO para datos 4G LTE.
 
 
--- Verifica SIM activa o con saldo.  
+:black_large_square: -- Verifica SIM activa o con saldo.  
 Se pueden realizar estos procesos y otros más, usando mensajes de texto (SMS) y códigos USSD.
 
 Escriba nuevos mensajes de texto (SMS) y revise o borre los anteriores.  
@@ -68,7 +68,7 @@ http://192.168.11.1/app/ussd.htm
  \*611# Compra de paquetes Internet y otros.
 
 
--- http://192.168.11.1/app/statistics_setup.htm  
+:black_large_square: -- http://192.168.11.1/app/statistics_setup.htm  
 Posibles cambios que afectan el registro de estadísticas de consumo para datos celular.
 
 _Monthly Statistic Starts From_  
@@ -85,7 +85,7 @@ Afecta las estadísticas de uso de datos por celular, colocándolas en cero.
 http://192.168.11.1/app/statistics.htm
 
 
--- http://192.168.11.1/status/info.htm  
+:black_large_square: -- http://192.168.11.1/status/info.htm  
 Información de estado.
 
 **LTE Connection**  
@@ -95,12 +95,12 @@ El botón CONNECT es la forma manual para conectar / desconectar los datos por c
 > Recuerde para tener una conexión automática, cada vez que encienda el MIFI UNE, se coloca la marca en **Auto Connect** y clic en el botón APPLY, en: http://192.168.11.1/network/lte_setup.htm
 
 
--- A partir de éste momento los equipos (computador, tablet, smartphone, nevera, etc) que conecte al MIFI UNE tienen la posibilidad de acceso a Internet.
+:white_large_square: -- A partir de éste momento los equipos (computador, tablet, smartphone, nevera, etc) que conecte al MIFI UNE tienen la posibilidad de acceso a Internet.
 
 > NOTA: Recuerde que por tratarse de una conexión por celular ésta puede ser lenta y si se dedica a ver vídeos en alta resolución, su cantidad de datos disponibles para navegación se van a ver seriamente disminuidos.
 
 
--- Si posee dispositivos Android tiene la posibilidad de marcar el equipo MIFI UNE como un punto de acceso con datos celular (MOBILE HOTSPOT)  
+:white_large_square: -- Si posee dispositivos Android tiene la posibilidad de marcar el equipo MIFI UNE como un punto de acceso con datos celular (MOBILE HOTSPOT)  
 Ésto da la posibilidad de recibir una advertencia si intenta descargar una gran cantidad de datos mientras se encuentra conectado por 3G o 4G.
 
 > Detalles de donde se encuentra "escondida" ésta opción en Android:  
