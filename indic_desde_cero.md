@@ -1,3 +1,4 @@
+
 ### Configuración desde CERO
 
 Necesaria realizar, luego de un [[RESET|indic_reset_reboot]] o por ser nuevo el MIFI UNE.  
@@ -15,24 +16,25 @@ Necesaria realizar, luego de un [[RESET|indic_reset_reboot]] o por ser nuevo el 
 > IMPORTANTE: Recomendación, saque la SIM para evitar consumo de datos (por celular) no deseados.  
 Instrucciones en las [[partes internas|guia_mifi_hardware#partes-internas]].
 
+ 
 
--- Conectarse a la red WIFI generada por el MIFI UNE.  
+:black_large_square: -- Conectarse a la red WIFI generada por el MIFI UNE.  
 NOTA: Revise la sección: [[Claves de referencia|indic_referencias]]  
 
 
--- Conectarse a la dirección para configurar el MIFI UNE.  
+:black_large_square:  -- Conectarse a la dirección para configurar el MIFI UNE.  
 Siga las instrucciones en la sección: [[Conexión de administrador para configuración|indic_conex_admin]]  
 Si la conexión es exitosa se abre automáticamente la página para configuración rápida u otra con la información de estado.
 
 
--- http://192.168.0.1/device/lang.htm  
+:black_large_square: -- http://192.168.0.1/device/lang.htm  
 Cambio a idioma inglés.  
 > 
 En todas las indicaciones se han usado los nombres de **menús en inglés**.  
 Opino que es más conciso y directo que el español en materia de indicaciones técnicas. --[[Gust AF|proy_colaboradores#gust-af]]  
 
 
--- http://192.168.0.1/device/pwr_manag.htm  
+:black_large_square: -- http://192.168.0.1/device/pwr_manag.htm  
 Cambia los tiempos para que el MIFI UNE entre en modo de ahorro de energía.  
 _Suspend_: Cantidad de tiempo para suspender el MIFI UNE.  
 _Deep Sleep_: Cantidad de tiempo para hibernar el MIFI UNE.
@@ -42,13 +44,13 @@ El modo se activa cuando no hay equipos conectados a la WIFI del MIFI UNE.
 
 
 
--- http://192.168.0.1/device/sys_manag.htm  
+:black_large_square: -- http://192.168.0.1/device/sys_manag.htm  
 CAMBIO contraseña (password) para el usuario administrador del MIFI UNE.  
 OPCIONAL cambio usuario (username).  
 
 
 
--- http://192.168.0.1/wifi/ssid1.htm  
+:black_large_square: -- http://192.168.0.1/wifi/ssid1.htm  
 Cambie los valores necesarios (para nombre y clave de la WIFI) y al final presione el botón APPLY.  
 Espere un momento y vuelva a conectarse a la nueva WIFI.
 
@@ -76,7 +78,7 @@ CAMBIO con WPA2-PSK(AES) por una clave de 11 caracteres, entre letras y números
 
 
 
--- http://192.168.0.1/network/lan_setup.htm  
+:black_large_square: -- http://192.168.0.1/network/lan_setup.htm  
 CAMBIO dirección IP para red WIFI generada por el MIFI UNE.  
 
 Cambie los valores necesarios y al final presione el botón APPLY.  
