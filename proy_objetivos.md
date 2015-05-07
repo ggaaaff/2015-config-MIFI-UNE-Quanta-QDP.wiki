@@ -1,16 +1,16 @@
 
-## Proyecto  
+## Proyecto wiki  
+
 
 ### Objetivos SI  
 
-* [[Configuración inicial|indic_desde_cero]] del MIFI UNE, por ser nuevo o luego de un [[RESET|indic_reset_reboot]].
+* [[Configuración inicial|indic_desde_cero]] del **MIFI UNE QUANTA QDP**, por ser nuevo o luego de un [[RESET|indic_reset_reboot]].
 
-* [[INDICACIONES|indic_00_indicaciones]] para tareas básicas, para no matarse la cabeza recordando cómo hacerlas.
-
+* [[INDICACIONES|indic_00_indicaciones]] paso a paso generales.
 
 
 ### Objetivos NO
 
-* NO HAY Indicaciones paso a paso con cada diminuto detalles.
+* NO HAY Explicación de cada diminuto detalle.
 
-* NO HAY Indicaciones para todas las capacidades (firewall, ping, y otras pocas) soportadas por el equipo.
+* NO HAY Indicaciones para todas las capacidades (firewall, ping, traceroute y otras pocas) soportadas por el equipo.
