@@ -2,7 +2,7 @@
 
 ***  
 
-Tips varios. Sección oculta. 2015.05.06
+Tips varios. Sección oculta.  
 
 
 
@@ -27,26 +27,9 @@ https://guides.github.com/features/mastering-markdown/
 #### Emoji interesantes  
 http://www.emoji-cheat-sheet.com/
 
-:white_medium_small_square:
-:black_medium_square:
-:white_medium_square:
-:black_large_square:
-:white_large_square:
-:white_check_mark:
-:black_square_button:
-:white_square_button:
-:black_circle:
-:white_circle:
-:red_circle:
-:large_blue_circle:  
+:black_small_square: :white_small_square: :black_circle:  :white_circle: :black_medium_small_square: :white_medium_small_square: :black_medium_square: :white_medium_square: :black_large_square: :white_large_square: :black_square_button: :white_square_button: :white_check_mark: :black_circle: :white_circle: :red_circle: :large_blue_circle: :radio_button:
 
-:warning: :bangbang: :information_source:
-
-
-:checkered_flag:
-:construction:
-:round_pushpin:
-:triangular_flag_on_post:
+:heavy_exclamation_mark: :warning: :bangbang: :information_source: :checkered_flag: :construction: :round_pushpin: :triangular_flag_on_post:
 
 
 
