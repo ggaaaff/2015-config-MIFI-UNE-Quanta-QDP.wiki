@@ -1,8 +1,15 @@
 
-## Guía rápida MIFI UNE
+## Guía rápida MIFI UNE Quanta QDP
 
 
 > 2015.04.03 Copiado y editado de la documentación en la guía rápida (impresa), que acompaña el equipo.  
+
+
+***
+> 
+* Ésta sección pertenece al [[proyecto wiki|home]], donde encuentra [[más indicaciones|indic_00_indicaciones]] para configurar el [[MIFI UNE|guia_mifi_hardware]].  
+* Si al leer y/o seguir las indicaciones, encuentra que no le sirven... por favor indique más detalles de su duda a la [comunidad](https://plus.google.com/communities/102160231354826702777).
+
 
 
 ### Uso inicial  
