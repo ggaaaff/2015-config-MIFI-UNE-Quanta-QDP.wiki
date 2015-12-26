@@ -13,7 +13,7 @@ En las siguientes secciones de la wiki encuentra la información necesaria para 
 [[Uso del MIFI UNE conectado a red de datos celular|indic_red_celular]]  
 [[Uso del MIFI UNE como puente hacía la WIFI de la casa o trabajo|indic_puente_wifi]]  
 
-**[[Uso SIM prepago|indic_sim_prepago]]**  
+**[[Uso micro SIM prepago|indic_sim_prepago]]**  
 [[Revisión información de estado (STATUS)|indic_status]]  
 
 [[Aplicar configuración guardada en archivo|indic_config_archivo]]  
