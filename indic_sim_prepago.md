@@ -1,5 +1,5 @@
 
-### Uso SIM prepago
+### Uso micro SIM prepago
 
 Importante revisar esta lista de chequeo cuando necesite activar un plan Internet prepago.  
 
@@ -7,7 +7,7 @@ Importante revisar esta lista de chequeo cuando necesite activar un plan Interne
 _Utilizados nombres de menús en inglés y español._ 
 
 Los pasos son generales y aplican a cualquier operador.  
-> En algunos ejemplos se utilizan referencias a Tigo, ya que es la SIM que he tenido disponible para realizar las pruebas. --[[Gust AF|proy_colaboradores#gust-af]] 
+> En algunos ejemplos se utilizan referencias a Tigo, ya que es la micro SIM que he tenido disponible para realizar las pruebas. --[[Gust AF|proy_colaboradores#gust-af]] 
 
 NOTA: Al final de la página encuentra códigos USSD para cada operador.
 
@@ -49,10 +49,10 @@ http://192.168.11.1/app/statistics.htm
 
 
 
-:black_large_square: -- Cerciorarse que el MIFI UNE tenga insertada una **SIM prepago**.
+:black_large_square: -- Cerciorarse que el MIFI UNE tenga insertada una **micro SIM prepago**.
 
 
-:black_large_square: -- Verifica SIM activa y saldo.
+:black_large_square: -- Verifica micro SIM activa y saldo.
 
 http://192.168.11.1/app/ussd.htm  
 Para consulta de saldo Tigo, escriba el código: *10#  
