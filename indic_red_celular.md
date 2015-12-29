@@ -43,7 +43,19 @@ Recomiendo: deje en AUTO.
 O seleccione 3G/2G o 4G si alguno de estas es su preferida.
 
 **APN**  
-Recomiendo: dejar en SELECTION.
+Nota: Sólo he realizado test para Tigo y Claro (Comcel). --[[Gust AF|proy_colaboradores#gust-af]]  
+> Ejemplo con los parámetros del APN para otros operadoradores se encuentran en varias páginas web, por ejemplo esta: 
+https://www.colombiandroid.com/general/guia-para-configurar-apn-de-operadores-colombianos-tigo-claro-y-movistar/ 
+
+> PARA TIGO:  
+Recomiendo: dejar en SELECTION.  
+
+> PARA CLARO:  
+Manual: internet.comcel.com.co  
+Username: comcel  
+Password: comcel  
+Re-Enter to Confirm: comcel  
+Method: NONE  
 
 
 :black_large_square: -- INSERTE una micro SIM  
