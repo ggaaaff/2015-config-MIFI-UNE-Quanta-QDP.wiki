@@ -156,3 +156,12 @@ http://www.tigo.com.co/personas/diainternet-Tigo
 http://www.claro.com.co/wps/portal/co/pc/personas/internet/internet-movil#03-Prepago
 
 
+
+#### Cobertura señal  
+
+**Tigo**  
+http://www.tigo.com.co/mundo-tigo/cobertura  
+http://www.tigo.com.co/mundo-tigo/cobertura/cobertura-4g  
+
+**Claro**  
+http://www.claro.com.co/portal/co/pc/personas/ayuda/mapa-cobertura-movil/  
