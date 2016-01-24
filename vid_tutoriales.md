@@ -18,13 +18,14 @@ Cada persona es responsable por el contenido expuesto en sus vídeos.
 
 #### Muestra partes externas e internas
 
-- Unboxing & Review MiFi de UNE - Bentek [6m, 7800 views]  
-Published on Jul 28, 2014  
-https://www.youtube.com/watch?v=0wX9yHjdER4  
+- Unboxing & Review MiFi Quanta QDP de UNE (4G LTE) - Bentek [6m, 52 views]  
+Published on Nov 30, 2015  
+https://www.youtube.com/watch?v=WREM-lMIYQU  
 -Con calma abre y describe lo que viene en la caja.  
 -Señala y explica partes externas.  
 -Describe iconos en pantalla y hace prueba de conexión con smartphone.  
 --En wiki desde: 2015.04.29  
+--El vídeo inicial del 2014 tuvo más de 7800 vistas, YT canceló esa cuenta.
 
 
 - WIFI 4G Quanta QDP - Mauricio Cabrera [4m, 2800 views]  
