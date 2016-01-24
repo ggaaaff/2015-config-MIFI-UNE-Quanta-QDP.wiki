@@ -37,7 +37,7 @@ Información del proyecto:
 Se necesitan conocimientos básicos en redes de computadoras, porque se va a configurar un equipo de telecomunicaciones tipo **router**.
 
 
-Pruebas realizadas en red celular 3G, con chip micro SIM Tigo (Prepagada).  
+Pruebas realizadas en red celular 3G, con micro SIM Tigo y Claro (Prepagada).  
 > **Equipo utilizado en pruebas.** Versión hardware y software:  
 Modem Version : QDPB-Generic_M92153030_130801_RS001A  
 Hardware Version : 2  
