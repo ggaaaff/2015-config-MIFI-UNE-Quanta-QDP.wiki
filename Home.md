@@ -2,17 +2,17 @@
 ## Introducción a wiki para configuración del MiFi UNE Quanta QDP
 
 
-### Conocer  
+### CONOCE  
 
-Hola, para conocer las capacidades del **MIFI UNE QUANTA QDP** revise los siguientes [[vídeos|vid_tutoriales]].  _Realizados por personas independientes a éste proyecto wiki._
+Hola, para conocer las capacidades del **MIFI UNE QUANTA QDP** revisa los siguientes [[vídeos|vid_tutoriales]].  _Realizados por personas independientes a éste proyecto wiki._
 
-Continúe con la identificación de los componentes.  _Basado en la documentación oficial._  
+Continua con la identificación de los componentes.  _Basado en la documentación oficial._  
 * [[Descripción partes externas e internas|guia_mifi_hardware]].  
 * [[Configuración inicial|guia_mifi_software#gu%C3%ADa-r%C3%A1pida-mifi-une]].
 
 
 
-### Configurar  
+### CONFIGURA  
 
 Indicaciones que permiten utilizar el equipo de manera estable, configurándolo desde cero.  
 * [[Conexión de administrador para configuración|indic_conex_admin]].  
@@ -37,7 +37,8 @@ Información del proyecto:
 Se necesitan conocimientos básicos en redes de computadoras, porque se va a configurar un equipo de telecomunicaciones tipo **router**.
 
 
-Pruebas realizadas en red celular 3G, con micro SIM Tigo y Claro (Prepagada).  
+Pruebas realizadas en red celular 3G.  
+Con micro SIM (planes prepago) de Tigo y Claro.  
 > **Equipo utilizado en pruebas.** Versión hardware y software:  
 Modem Version : QDPB-Generic_M92153030_130801_RS001A  
 Hardware Version : 2  
