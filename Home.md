@@ -4,13 +4,12 @@
 
 ### CONOCE  
 
-Hola, para conocer las capacidades del **MIFI UNE QUANTA QDP** revisa los siguientes [[vídeos|vid_tutoriales]].  _Realizados por personas independientes a éste proyecto wiki._
-
-Continua con la identificación de los componentes.  _Basado en la documentación oficial._  
+Hola, empieza con la identificación de los componentes del **MIFI UNE QUANTA QDP** .  
+_Basado en la documentación oficial._  
 * [[Descripción partes externas e internas|guia_mifi_hardware]].  
 * [[Configuración inicial|guia_mifi_software#gu%C3%ADa-r%C3%A1pida-mifi-une]].
 
-
+Conoce las capacidades del MIFI en los siguientes [[vídeos|vid_tutoriales]].  _Realizados por personas independientes a éste proyecto wiki._
 
 ### CONFIGURA  
 
