@@ -2,7 +2,8 @@
 ### Uso del MIFI UNE como puente hacía la WIFI de la casa o trabajo
 
 El objetivo es usar la capacidad y velocidad de la red WIFI de la casa, trabajo, etc.  
-> No es necesario estar conectado a una red de datos celular (3G o 4G), tener cobertura o una SIM insertada.
+> No es necesario una SIM insertada.  
+> No es necesario conexión a red de datos celular (3G o LTE).  
 
 Escenarios de ejemplo:  
 > 
