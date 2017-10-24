@@ -1,5 +1,12 @@
 
-## Introducción a wiki para configuración del MiFi UNE Quanta QDP
+## Introducción a wiki para configuración del MiFi UNE Quanta QDP 
+
+**La finalidad de la WIKI es dar una configuración completa** al MIFI para dejarlo funcionando BIEN.  
+Al ser un dispositivo que permite activar / desactivar varios modos; se ha dividido la configuración para reflejar esa flexibilidad. 
+
+> Para aprovechar todas las capacidades del MIFI, la sugerencia es revisar toda la Wiki.  
+> **Para una persona con conocimientos muy básicos de configuración de computadores,** en 2 horas (o menos) va a obtener un MIFI bien configurado y FUNCIONAL. 
+
 
 
 ### CONOCE  
