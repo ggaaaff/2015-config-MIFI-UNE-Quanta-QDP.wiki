@@ -33,7 +33,7 @@ Indicaciones que permiten utilizar el equipo de manera estable, configurándolo 
 Información del proyecto:  
 * [[Objetivos|proy_objetivos]] alcanzados.  
 * [[Colaboradores|proy_colaboradores]].  
-* [Comunidad](https://plus.google.com/communities/102160231354826702777).
+* [[Comunidad|proy_comunidad]].  
 * [[Historial|proy_historial]] de sucesos.  
 
 
