@@ -72,6 +72,6 @@ Ya que la conversión es _automágica_.
 `pandoc --standalone --output output.html --to html5  --from markdown_github INPUT_FILES_01.md`
 
 
-> Las 21 páginas de la wiki (a fecha 2015.05.07):  
-Home.md  vid_tutoriales.md  guia_mifi_hardware.md  guia_mifi_software.md  indic_00_indicaciones.md  indic_referencias.md  indic_conex_admin.md  indic_dudas.md  indic_desde_cero.md  indic_red_celular.md  indic_puente_wifi.md  indic_sim_prepago.md  indic_status.md  indic_config_archivo.md  indic_tarjeta_sd.md  indic_reset_reboot.md  indic_otras.md  proy_objetivos.md  proy_colaboradores.md  proy_historial.md  zz_trucos.md  
+> Las 22 páginas de la wiki (a fecha 2019-03-29):  
+Home.md  vid_tutoriales.md  guia_mifi_hardware.md  guia_mifi_software.md  indic_00_indicaciones.md  indic_referencias.md  indic_conex_admin.md  indic_dudas.md  indic_desde_cero.md  indic_red_celular.md  indic_puente_wifi.md  indic_sim_prepago.md  indic_status.md  indic_config_archivo.md  indic_tarjeta_sd.md  indic_reset_reboot.md  indic_otras.md  proy_objetivos.md  proy_colaboradores.md  proy_comunidad.md  proy_historial.md  zz_trucos.md  
 
